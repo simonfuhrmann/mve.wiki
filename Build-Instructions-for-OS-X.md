@@ -1,6 +1,7 @@
 * Downloaded Git from http://git-scm.com/
 * Got MVE: git clone git://github.com/simonfuhrmann/mve.git
 * Installed MacOS X Developer Tools (latest Command Line Tools for XCode)
+ * https://developer.apple.com/downloads/
 * Added include path -I/usr/X11/include to libs/mve/Makefile (for libpng)
 * Installed homebrew
  * Installed packages libjpeg, libtiff, glew (for OpenGL)

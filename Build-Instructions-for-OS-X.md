@@ -13,4 +13,4 @@
   * You may also remove `QMAKE_LIBDIR_QT`
 * Build MVE and UMVE
  * `cd mve; make`
- * `cd apps/umve; qmake; make`
+ * `cd apps/umve; qmake; make; open umve.app`

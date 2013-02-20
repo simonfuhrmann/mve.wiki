@@ -14,8 +14,7 @@
 * Build MVE and UMVE
  * `cd mve; make`
  * `cd apps/umve; qmake; make; open umve.app`
- * Sometimes, when `qmake` does not generate a `Makefile` but some random X-Code project, try
-  * `qmake -spec macx-g++`
+ * Sometimes, when `qmake` does not generate a `Makefile` but some random X-Code project, try `qmake -spec macx-g++`
 
 Depending on your build environment, creating a `umve.pro.priv` file with the following content may help:
 

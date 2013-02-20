@@ -16,6 +16,7 @@
  * `cd apps/umve; qmake; make; open umve.app`
  * Sometimes, when `qmake` does not generate a `Makefile` but some random X-Code project, try
   * `qmake -spec macx-g++`
+
 Depending on your build environment, creating a `umve.pro.priv` file with the following content may help:
 
 * `QMAKE_CFLAGS_X86_64 += -mmacosx-version-min=10.7`

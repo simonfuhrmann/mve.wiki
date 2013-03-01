@@ -1,4 +1,4 @@
-> [Home] ▸ **Build Instructions for OS X**
+> [Wiki](Home) ▸ **Build Instructions for OS X**
 
 ## General build instructions
 

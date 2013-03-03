@@ -22,8 +22,8 @@ MVE files contain a file format to store views for the [[Multi View Environment]
 The file signature (first bytes in the file) is the hex byte values <code>89 4D 56 45 0A</code>.
 
 * `89`: Has the high bit set to discriminate from text files.
-* `4D 56 45`: The letters ''MVE'' in ASCII to discriminate these file in a text editor.
-* `0A`: A unix newline character.
+* `4D 56 45`: The letters ''MVE'' in ASCII to discriminate the file in a text editor.
+* `0A`: A Unix newline character.
 
 ### Headers ###
 

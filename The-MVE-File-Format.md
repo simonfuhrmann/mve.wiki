@@ -1,3 +1,3 @@
-> [MVE Wiki](Home) ▸ **The MVE File Format**
+> [Wiki Home](Home) ▸ **The MVE File Format**
 
 ## Blahdi ##

@@ -6,4 +6,5 @@ The Multi-View Environment is an effort to ease the work with multi-view dataset
 
 The main point of interest for MVE is the [official MVE website](http://www.gris.informatik.tu-darmstadt.de/projects/multiview-environment/). However, you may find additional information and instructions on this website.
 
+* [[The MVE File Format]]
 * [[Build Instructions for OS X]]

@@ -37,7 +37,7 @@ The headers specify both meta data and how the image and data chunks, called <i>
 * `data NAME SIZE`: Declares an arbitrary data embedding.
 * `end_headers`: Indicates that there are no more headers.
 
-The ''camera-ext'', ''camera-int'' and ''name'' header must appear at most once. There may be any amount of ''image'' and ''data'' embeddings. Headers are finalized with ''end_headers''. Typical image embeddings are "original", "undistorted" or "depthmap". Typical data embeds are: "exif".
+The `camera-ext`, `camera-int` and `name` header must appear at most once. There may be any amount of `image` and `data` embeddings. Headers are finalized with `end_headers`. Typical image embeddings are "original", "undistorted" or "depthmap". Typical data embeds are: "exif".
 
 The `ID` field is a unique numeric identifier for the view within the scene. `NAME` is a unique alpha-numeric identifier within the view (may contain special characters but no white spaces). `WIDTH`, `HEIGHT`, `CHANNELS` and `SIZE` are unsigned integers values. The field `TYPE` referes to one of `uint8`, `uint16`, `sint32`, `float` and `double`. The extrinsic and intrinsic camera parameters `PARAM` are defined as follows:
 
@@ -55,7 +55,7 @@ embedding thumbnail 32400
 [...data here...]
 ````
 
-Image data is organized in interleaved order (rather than in planar order). This means a typical RGB image is stored as "RGBRGBRGB..." rather than "RRR...GGG...BBB...". Data embeddings may contain arbitrary (binary) data. For simplicity reasons, internally data embeddings are handled as images with ''width'' set to byte size, ''height'' and ''channels'' set to 1 with ''uint8_t'' data type.
+Image data is organized in interleaved order (rather than in planar order). This means a typical RGB image is stored as "RGBRGBRGB..." rather than "RRR...GGG...BBB...". Data embeddings may contain arbitrary (binary) data. For simplicity reasons, internally data embeddings are handled as images with `width` set to byte size, `height` and `channels` set to 1 with `uint8` data type.
 
 ### Compression ###
 

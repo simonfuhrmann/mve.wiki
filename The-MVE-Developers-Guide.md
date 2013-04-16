@@ -12,4 +12,8 @@ MVE uses [Doxygen](http://www.stack.nl/~dimitri/doxygen/) as API level documenta
 
 MVE uses [Google's testing framework](https://code.google.com/p/googletest/) for unit tests, these files are prefixed with `_gtest_*` and can be built with `make gtest`. Regular test files (with a `main()` function) are prefixed with `_test*` and can be built using `make test`. All files starting with `_` are not built and linked when compiling the libraries.
 
-In order run unit tests, download a copy of [Google's testing framework](https://code.google.com/p/googletest/). Export the environment variable `GTEST_PATH` and point to the gtest directory. Then `cd $GTEST_PATH/make` and run `make`. This compiles the test framework which is used for linking.
+Compile and prepare GoogleTest in the following way:
+* Download a copy of [Google's testing framework](https://code.google.com/p/googletest/).
+* Export the environment variable `GTEST_PATH` and point to the gtest directory.
+* `cd $GTEST_PATH/make` and run `make`. This compiles the test framework which is used for linking.
+* Rename the resulting `gtest_main.a` to `libgtest_main.a`.

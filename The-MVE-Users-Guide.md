@@ -1,3 +1,5 @@
+> [Wiki Home](Home) ▸ **The MVE Users Guide**
+
 This is the Multi-View Environment user's guide. It documents building, installation and a few other topics.
 
 ## Building MVE and UMVE ##

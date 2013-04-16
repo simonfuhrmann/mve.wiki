@@ -48,18 +48,6 @@ The most convenient method to create MVE datasets is to use the `makescene` comm
 
 There are other ways to create MVE datasets. The most flexible but also most involved method is to use the MVE API. This involves creating the dataset directory, the `views/` directory, optionally creating or copying the bundle file, and implementing a program that creates the views with the help of the `mve::View` class. You may want to look at the `makescene` application code and the API level documentation (see below).
 
-## Developing with MVE ##
-
-Just a few notes on developing MVE itself.
-
-MVE uses [Doxygen](http://www.stack.nl/~dimitri/doxygen/) as API level documentation tool. In order to build the docs, you need to have Doxygen installed on your system. To generate the API documentation, use the following commands (note the subtle but important distinction between doc and docs).
-
-    # cd mve
-    # make doc
-    # webbrowser docs/doxygen.html
-
-Developing library functionality: MVE uses [Google's testing framework](https://code.google.com/p/googletest/) for unit tests, these files are prefixed with `_gtest_*` and can be built with `make gtest`. Regular test files (with a `main()` function) are prefixed with `_test*` and can be built using `make test`. All files starting with `_` are not built and linked when compiling the libraries.
-
 ## Contributions and Licensing ##
 
 You are welcome to send in contributions to MVE that add new functionality or fix bugs. Note that only contributions that meet the quality standards of the libraries are likely to go into our code base. However, be aware that all contributions will be published under MVE licensing model, that is the GPL 3 license and potentially other individual and commercial licenses. If you want to license the code for commercial purposes, please get in contact with us.

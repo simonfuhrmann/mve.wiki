@@ -34,7 +34,7 @@ The UMVE application supports the following features:
 * Loading and rendering of triangle meshes.
 * Triangulation of depth maps.
 
-Note: UMVE does not yet support Structure-from-Motion scene reconstruction from a set of input photographs. This is typically done using an external application, like [Noah Snavely's Bundler](http://phototour.cs.washington.edu/bundler/). The bundler output can then be converted to a MVE scene using the `makescene` command line application, which is included in the distribution. Specific importers for other input formats can easily be implemented using the MVE API.
+Note: UMVE does not yet support [[Structure from Motion]] scene reconstruction from a set of input photographs. This is typically done using an external application, like [Noah Snavely's Bundler](http://phototour.cs.washington.edu/bundler/). The bundler output can then be converted to a MVE scene using the `makescene` command line application, which is included in the distribution. Specific importers for other input formats can easily be implemented using the MVE API.
 
 Note: MVE does not yet include code to create a global surface mesh by combining several depth maps (e.g. the depth maps produced by the integrated multi-view stereo algorithm). For these topics we refer you to the project websites for the following papers:
 

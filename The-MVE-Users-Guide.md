@@ -24,7 +24,7 @@ To conclude, building and executing under Linux and OSX is as easy as:
     # qmake && make -j6
     # ./umve
 
-Building under MS Windows may work aswell. However, documenting this process is currently out of scope of this document.
+See also [[Build Instructions for OS X]] and [[Build Instructions for Windows]].
 
 ## Running UMVE ##
 

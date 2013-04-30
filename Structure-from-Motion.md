@@ -22,7 +22,7 @@ Things that are still to do:
 * Proper data structures to add the next view
 * etc.
 
-## Relevant Literature for the SfM System ##
+## Relevant Literature ##
 
 * SIFT: Distinctive Image Features from Scale-Invariant Keypoints (Lowe, IJCV 2004)
 * SURF: Speeded Up Robust Features (Bay et al., CVIU 2008)

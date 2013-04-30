@@ -1,6 +1,6 @@
 > [Wiki Home](Home) ▸ **Structure from Motion**
 
-## Structure from Motion (SfM) ##
+## Features and Tasks ##
 
 The MVE SfM system is currently in construction. The code is available from the "sfm" branch. It currently features:
 

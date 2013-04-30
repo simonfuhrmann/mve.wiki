@@ -6,9 +6,8 @@ The Multi-View Environment is an effort to ease the work with multi-view dataset
 
 For further documentation, refer to these Wiki pages.
 
-* [[The MVE Users Guide]]
- * [[Build Instructions for OS X]]
-* [[The MVE Developers Guide]]
+* [[The MVE Users Guide]] (Building, Running, Licensing, etc.)
+* [[The MVE Developers Guide]] (API Docs, Unit Tests, etc.)
 * [[The MVE File Format]]
 
 ## Features ##

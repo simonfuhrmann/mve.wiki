@@ -24,6 +24,7 @@ Things that are still to do:
 
 ## Relevant Literature ##
 
+* Multiple View Geometry in Computer Vision, 2nd Edition (Hartley & Zisserman, Book, 2003)
 * SIFT: Distinctive Image Features from Scale-Invariant Keypoints (Lowe, IJCV 2004)
 * SURF: Speeded Up Robust Features (Bay et al., CVIU 2008)
 * Robust Rotation and Translation Estimation in Multiview Reconstruction (Martinec et al., CVPR 2007)

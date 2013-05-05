@@ -38,7 +38,7 @@ Apart from UMVE, most time-consuming operations are also available as console ap
 
 Currently, there is no install procedure.
 
-MVE as well as UMVE is not dependent on any external files (except the UMVE shaders). As such, you can easily install UMVE by copying the compiled binary file to any directory in your `$PATH`, or linking to it. Make sure that the `shader/` directory is located just next to the binary.
+MVE does not depend on any external files. UMVE only requires access to the shaders, and expects these files in a "shader" directory located next to the binary. Thus, it is easy to install UMVE by copying the binary and the shader directory anywhere you want.
 
 ## Creating Datasets ##
 
@@ -50,12 +50,4 @@ There are other ways to create MVE datasets. The most flexible but also most inv
 
 ## Contributions and Licensing ##
 
-You are welcome to send in contributions to MVE that add new functionality or fix bugs. Note that only contributions that meet the quality standards of the libraries are likely to go into our code base. However, be aware that all contributions will be published under MVE licensing model, that is the GPL 3 license and potentially other individual and commercial licenses. If you want to license the code for commercial purposes, please get in contact with us.
-
-The libraries and applications has been developed by, or received contributions from the following persons (replace @gris with @gris.informatik.tu-darmstadt.de).
-
-* Simon Fuhrmann (simon.fuhrmann@gris)
-* Ronny Klowsky (ronny.klowsky@gris)
-* Jens Ackermann (jens.ackermann@gris)
-* Sebastian Koch (sebastian.koch@gris)
-* Fabian Langguth (fabian.langguth@gris)
+You are welcome to send in contributions to MVE that add new functionality or fix bugs. By submitting code to MVE, you consent that all contributions will be published under the same license as MVE (see COPYING.txt for details), and contributed code is up to future changes in licensing or licensing to third parties on an individual basis. If you want to license the code for commercial purposes, please get in contact with us.

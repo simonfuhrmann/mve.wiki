@@ -50,4 +50,4 @@ There are other ways to create MVE datasets. The most flexible but also most inv
 
 ## Contributions and Licensing ##
 
-You are welcome to send in contributions to MVE that add new functionality or fix bugs. By submitting code to MVE, you consent that all contributions will be published under the same license as MVE (see COPYING.txt for details), and contributed code is up to future changes in licensing or licensing to third parties on an individual basis. If you want to license the code for commercial purposes, please get in contact with us.
+You are welcome to send in contributions to MVE that add new functionality or fix bugs. By submitting code to MVE, you consent that all contributions will be published under the same license as MVE (see COPYING.txt for details), and all contributed code is up to future changes in licensing or licensing to third parties on an individual basis. If you want to license the code for commercial purposes, please get in contact with us.

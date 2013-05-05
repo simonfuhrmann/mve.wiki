@@ -4,8 +4,8 @@
 
 Building is a two step process:
 
-1. <b>Building the libraries.</b> In order to build the libraries, type make in the base path or in the libs/ directory. Note that the "ogl" library is required for UMVE, but most applications do not require that library. (In fact, as of now, only UMVE requires this library.) Building this library will fail on systems without OpenGL, but this is fine as long as only applications not requiring "ogl" are built afterwards.
-2. <b>Building applications.</b> Applications need to be build manually by typing make in the corresponding directory of the application. For some applications (like UMVE), `qmake` is used as build system. In these cases type `qmake` followed by `make` to build the application.
+1. <b>Building the libraries.</b> In order to build the libraries, type `make` in the base path or in the `libs/` directory. Note that the "ogl" library is required for UMVE, but most applications do not require that library. (In fact, as of now, only UMVE requires this library.) Building this library will fail on systems without OpenGL, and this is fine as long as "ogl" is not required.
+2. <b>Building applications.</b> Applications need to be build manually by typing `make` in the corresponding directory of the application. For some applications (like UMVE), `qmake` is used as build system. In these cases type `qmake` followed by `make` to build the application.
 
 Requirements to compile and run MVE or UVME are:
 
@@ -38,7 +38,7 @@ Apart from UMVE, most time-consuming operations are also available as console ap
 
 Currently, there is no install procedure.
 
-MVE does not depend on any external files. UMVE only requires access to the shaders, and expects these files in a "shader" directory located next to the binary. Thus, it is easy to install UMVE by copying the binary and the shader directory anywhere you want.
+MVE does not depend on any external files. UMVE only requires access to the shaders, and expects these files in the "shader" directory located next to the binary. Thus, it is easy to install UMVE by copying the binary and the shader directory anywhere you want.
 
 ## Creating Datasets ##
 

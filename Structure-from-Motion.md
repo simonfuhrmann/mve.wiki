@@ -1,6 +1,12 @@
 > [Wiki Home](Home) ▸ **Structure from Motion**
 
-## Features and Tasks ##
+## External SfM Systems ##
+
+MVE supports import of SfM results from external SfM systems: [VisualSFM](http://homes.cs.washington.edu/~ccwu/vsfm/) and the [Noah Bundler](http://phototour.cs.washington.edu/bundler/). The import is handled using the `makescene` application.
+
+## The MVE SfM System ##
+
+### Features and Tasks ###
 
 The MVE SfM system is currently in construction. The code is available from the "sfm" branch. It currently features:
 
@@ -22,7 +28,7 @@ Things that are still to do:
 * Proper data structures to add the next view
 * etc.
 
-## Relevant Literature ##
+### Relevant Literature ###
 
 * Multiple View Geometry in Computer Vision, 2nd Edition (Hartley & Zisserman, Book, 2003)
 * SIFT: Distinctive Image Features from Scale-Invariant Keypoints (Lowe, IJCV 2004)

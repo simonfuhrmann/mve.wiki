@@ -10,7 +10,7 @@ where `K` is the calibration matrix, `R` is the world to camera rotation matrix,
 
 ### Extrinsic Parameters ###
 
-The extrinsic parameters transform 3D points `X` in world coordinates into 3D points in camera coordinates `X' = R * X + t`. This transformation can also be applied using homogeneous coordinates `X' = (R|t) * X` where `(R|t)` is a 3x4 matrix. The translation vector is computed from the known camera center as `t = -R * c`. The camera center is computed from the known translation as <code>c = -R<sup>-1</sup> * t</code>. The inverse of `R` can be obtained by transposing `R` (only if `R` is a proper rotation matrix, i.e. R<sup>-1</sup> = R<sup>T</sup>). To transform a point in camera coordinates to world coordinates, the inverse world-to-camera, or camera-to-world, transformation is applied: <code>X = R<sup>-1</sup> * X' - R<sup>-1</sup> * t</code>.
+The extrinsic parameters transform 3D points `X` in world coordinates into 3D points in camera coordinates `X' = R * X + t`. This transformation can also be applied using homogeneous coordinates `X' = (R|t) * X` where `(R|t)` is a 3x4 matrix. The translation vector is computed from the known camera center as `t = -R * c`. The camera center is computed from the known translation as <code>c = -R<sup>-1</sup> * t</code>. The inverse of `R` can be obtained by transposing `R` (only if `R` is a proper rotation matrix, i.e. `R<sup>-1</sup> = R<sup>T</sup>`). To transform a point in camera coordinates to world coordinates, the inverse world-to-camera, or camera-to-world, transformation is applied: <code>X = R<sup>-1</sup> * X' - R<sup>-1</sup> * t</code>.
 
 ### Intrinsic Parameters ###
 

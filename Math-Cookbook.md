@@ -2,7 +2,7 @@
 
 ## Camera Conventions ##
 
-The MVE camera conventions use common textbook notation, e.g. from the book "Multiple View Geometry in Computer Vision" from Hartley and Zisserman. The projection of a 3D point `X` in space on the image plane works as follows:
+The MVE camera conventions use common textbook notation, e.g. from the book "Multiple View Geometry in Computer Vision" by Hartley and Zisserman. The projection of a 3D point `X` in space on the image plane works as follows:
 
     x = K * (R * X + t)
 
@@ -11,6 +11,10 @@ where `K` is the calibration matrix, `R` is the world to camera rotation matrix,
 ### Extrinsic Parameters ###
 
 The extrinsic parameters transform 3D points `X` in world coordinates into 3D points in camera coordinates `X' = R * X + t`. This transformation can also be applied using homogeneous coordinates `X' = (R|t) * X` where `(R|t)` is a 3x4 matrix. The translation vector is computed from the known camera center as `t = -R * c`. The camera center is computed from the known translation as <code>c = -R<sup>-1</sup> * t</code>. The inverse of `R` can be obtained by transposing `R` (only if `R` is a proper rotation matrix, i.e. <code>R<sup>-1</sup> = R<sup>T</sup></code>). To transform a point in camera coordinates to world coordinates, the inverse world-to-camera, or camera-to-world, transformation is applied: <code>X = R<sup>-1</sup> * (X' - t)</code>.
+
+The extrinsic parameters perform a transformation into the camera coordinate system. The camera coordinate system conventions are those of Hartley and Zisserman: The camera is looking along the positive z-axis, the x-axis goes to the left and the y-axis goes upwards.
+
+[[images/camera_coordinate_system.png]]
 
 ### Intrinsic Parameters ###
 

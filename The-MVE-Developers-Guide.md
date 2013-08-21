@@ -16,4 +16,3 @@ Compile and prepare GoogleTest in the following way:
 * Download a copy of [Google's testing framework](https://code.google.com/p/googletest/).
 * Export the environment variable `GTEST_PATH` and point to the gtest directory.
 * `cd $GTEST_PATH/make` and run `make`. This compiles the test framework which is used for linking.
-* Rename the resulting `gtest_main.a` to `libgtest_main.a`.

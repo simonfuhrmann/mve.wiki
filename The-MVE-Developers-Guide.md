@@ -10,7 +10,7 @@ MVE uses [Doxygen](http://www.stack.nl/~dimitri/doxygen/) as API level documenta
 
 ## Hacking MVE ##
 
-MVE has a strict style policy. Please look at [[The MVE Coding Style]] for information.
+MVE has a strict style policy. Please look at [[The MVE Coding Style]] for information. When changes to MVE have an impact on already developed code, we may provide to fix affected code in an automated way here: [[Support and Updates]].
 
 ## Testing with GoogleTest ##
 

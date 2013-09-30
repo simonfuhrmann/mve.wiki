@@ -1,4 +1,4 @@
-> [Wiki Home](Home) ▸ **The MVE Coding Style**
+> [Wiki Home](Home) ▸ [[The MVE Developers Guide]] ▸ **The MVE Coding Style**
 
 ## Coding Style ##
 

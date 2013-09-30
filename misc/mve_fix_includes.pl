@@ -14,6 +14,7 @@ my %table = (
     "mve/bundlefile.cc" => "mve/bundle_file.cc",
     "mve/bundlefile.h" => "mve/bundle_file.h",
     "mve/imagebase.h" => "mve/image_base.h",
+    "mve/imagecolor.h" => "mve/image_color.h",
     "mve/imagedrawing.h" => "mve/image_drawing.h",
     "mve/imageexif.cc" => "mve/image_exif.cc",
     "mve/imageexif.h" => "mve/image_exif.h",

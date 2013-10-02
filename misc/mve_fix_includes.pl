@@ -38,6 +38,7 @@ my %table = (
     "mve/vertexinfo.h" => "mve/mesh_info.h",
 
     "ogl/cam2d.cc" => "ogl/camera_2d.cc",
+    "ogl/cam2d.h" => "ogl/camera_2d.h",
     "ogl/camtrackball.cc" => "ogl/camera_trackball.cc",
     "ogl/camtrackball.h" => "ogl/camera_trackball.h",
     "ogl/keysyms.h" => "ogl/key_symbols.h",

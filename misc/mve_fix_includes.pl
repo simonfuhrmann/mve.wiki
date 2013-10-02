@@ -75,7 +75,7 @@ sub fix_files
         while (<$infh>) {
             foreach my $key (keys %table)
             {
-                s/(^\s*#\s*include\s*)["<]$key[">](.*)$/$1"$table{$key}"$2/;
+                s/(^\s*#\s*include\s*["<])$key([">].*)$/$1$table{$key}$2/;
             }
             print $outfh $_;
         }

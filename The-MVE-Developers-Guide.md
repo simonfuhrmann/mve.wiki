@@ -10,9 +10,9 @@ MVE uses [Doxygen](http://www.stack.nl/~dimitri/doxygen/) as API level documenta
 
 ## Programming with MVE ##
 
-Writing your own code based on MVE, there is not much you have to do. Set your include path and link to the libraries afterwards. You can also copy [one of our Makefiles](https://github.com/simonfuhrmann/mve/blob/master/apps/makescene/Makefile) to get started. This will compile all `.cc` files and link a binary with the name of the containing directory.
+To write your own code based on MVE, there is not much you have to do. Set your include path and link to the libraries to create your binary. You can also copy [one of our Makefiles](https://github.com/simonfuhrmann/mve/blob/master/apps/makescene/Makefile) to get started. This will compile all `.cc` files and create a binary with the name of the containing directory.
 
-Here are a few examples using the libraries:
+Here are a few examples how to use the libraries:
 
 * [[Code Example: Create a view from images]]
 

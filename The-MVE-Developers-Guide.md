@@ -1,12 +1,20 @@
 > [Wiki Home](Home) ▸ **The MVE Developers Guide**
 
-## Doxygen API Level Documentation ##
+## API Level Documentation ##
 
 MVE uses [Doxygen](http://www.stack.nl/~dimitri/doxygen/) as API level documentation tool. In order to build the docs, you need to have Doxygen installed on your system. To generate the API documentation, use the following commands (note the subtle but important distinction between doc and docs).
 
     # cd mve
     # make doc
     # webbrowser docs/doxygen.html
+
+## Programming with MVE ##
+
+Writing your own code based on MVE, there is not much you have to do. Set your include path and link to the libraries afterwards. You can also copy [one of our Makefiles](https://github.com/simonfuhrmann/mve/blob/master/apps/makescene/Makefile) to get started. This will compile all `.cc` files and link a binary with the name of the containing directory.
+
+Here are a few examples using the libraries:
+
+* [[Code Example: Create a view from images]]
 
 ## Hacking MVE ##
 

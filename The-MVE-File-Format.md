@@ -48,7 +48,7 @@ The 3x3 rotation matrix `ROT` represents the world-to-camera rotation matrix is 
 
 ### Embeddings ###
 
-All embeddings (images and data) need to be declared in the file headers. Embeddings appear in declaration order. Embeddings are introduced with the keyword `embedding`, their NAME, and size in bytes, separated by exactly one space character `0x32`, and an ending newline character `0x0A`. The data (possibly binary) follows in the next line. For example
+All embeddings (images and data) need to be declared in the file headers. Embeddings appear in declaration order. Embeddings are introduced with the keyword `embedding`, their NAME, and size in bytes, separated by exactly one space character `0x20`, and an ending newline character `0x0A`. The data (possibly binary) follows in the next line. For example
 
 ````
 embedding thumbnail 32400

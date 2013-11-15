@@ -1,6 +1,10 @@
 > [Wiki Home](Home) ▸ [[The MVE Developers Guide]] ▸ Code Example: Create a view from images
 
 ```c++
+#include "mve/image.h"
+#include "mve/image_io.h"
+#include "mve/view.h"
+
 int
 main (void)
 {

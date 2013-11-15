@@ -41,14 +41,14 @@ The `camera-ext`, `camera-int` and `name` header must appear at most once. There
 
 The `ID` field is a unique numeric identifier for the view within the scene. `NAME` is a unique alpha-numeric identifier within the view (may contain special characters but no white spaces). `WIDTH`, `HEIGHT`, `CHANNELS` and `SIZE` are unsigned integers values. The field `TYPE` referes to one of `uint8`, `uint16`, `sint32`, `float` and `double`. The extrinsic and intrinsic camera parameters `PARAM` are defined as follows:
 
-* `camera-ext TRANS_X TRANS_Y TRANS_Z ROT_1 ROT_2 ROT_3 ROT_4 ROT_5 ROT_6 ROT_7 ROT_8 ROT_9`.
-* `camera-int FOCAL_LENGTH RAD_DISTORT_1 RAD_DISTORT_2 PIXEL_ASPECT PRINCIPAL_POINT_X PRINCIPAL_POINT_Y`.
+* `camera-ext TRANS_X TRANS_Y TRANS_Z ROT_1 ROT_2 ROT_3 ROT_4 ROT_5 ROT_6 ROT_7 ROT_8 ROT_9`
+* `camera-int FOCAL_LENGTH RAD_DISTORT_1 RAD_DISTORT_2 PIXEL_ASPECT PRINCIPAL_POINT_X PRINCIPAL_POINT_Y`
 
 The 3x3 rotation matrix `ROT` represents the world-to-camera rotation matrix is given in row-wise order. The only required intrinsic parameter is the focal length. See [[MVE Math Cookbook]] for details how these parameters are used. 
 
 ### Embeddings ###
 
-All embeddings (images and data) need to be declared in the file headers. Embeddings appear in declaration order. Embeddings are introduced with the keyword "embedding", their NAME and size in bytes, and ending with a newline character `0A`. The data (possibly binary) follows in the next line. For example
+All embeddings (images and data) need to be declared in the file headers. Embeddings appear in declaration order. Embeddings are introduced with the keyword `embedding`, their NAME, and size in bytes, separated by exactly one space character `0x32`, and an ending newline character `0x0A`. The data (possibly binary) follows in the next line. For example
 
 ````
 embedding thumbnail 32400
@@ -59,7 +59,7 @@ Image data is organized in interleaved order (rather than in planar order). This
 
 ### Compression ###
 
-Compression is currently not supported. MVE files are stored uncompressed for fast seeking inside the file, and to direct-write embeddings that have changed directly into the correct position into the file. A few notes on a potential compression feature:
+Compression is currently not supported. MVE files are stored uncompressed for fast seeking inside the file, and to direct-write embeddings that have changed directly to the correct position into the file. A few notes on a potential compression feature:
 
 * A compression library needs seeking support within the file.
 * [ZLIB](http://www.zlib.net/) cannot be used for compression, since `gzseek()` is not optimized and may process/read all data between the current position and seek position.

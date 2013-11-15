@@ -14,8 +14,8 @@ To write your own code based on MVE, there is not much you have to do. Set your 
 
 Here are a few examples how to use the libraries:
 
-* [[Code Example: Create a view from images]]
-* [[Code Example: Iterate over images in a scene]]
+* [[Code Example: Create a View from Images]]
+* [[Code Example: Iterate over Images in a Scene]]
 
 ## Hacking MVE ##
 

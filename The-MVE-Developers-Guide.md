@@ -19,7 +19,7 @@ Here are a few examples how to use the libraries:
 
 ## Hacking MVE ##
 
-MVE has a strict style policy. Please look at [[The MVE Coding Style]] and [[How to Contribute]] for information. When changes to MVE have an impact on already developed code, we may provide to fix affected code in an automated way here: [[Support and Updates]].
+MVE has a strict style policy. Please look at [[The MVE Coding Style]] and [[How to Contribute]] for information. When changes to MVE have an impact on already developed code, we may provide tools to fix affected code in an automated way here: [[Support and Updates]].
 
 ## Testing with GoogleTest ##
 

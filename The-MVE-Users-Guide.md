@@ -13,7 +13,7 @@ Requirements to compile and run MVE or UVME are:
 * libpng (for MVE, http://www.libpng.org/pub/png/libpng.html)
 * libtiff (for MVE, http://www.libtiff.org/)
 * OpenGL (for libogl in MVE and UMVE)
-* QT 4 (for UMVE, exact version unknown, http://qt.nokia.com
+* Qt 4 or 5 (for UMVE, http://qt.nokia.com)
 
 To conclude, building and executing under Linux and OSX is as easy as:
 

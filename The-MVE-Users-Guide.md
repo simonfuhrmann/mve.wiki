@@ -42,9 +42,11 @@ MVE does not depend on any external files. UMVE only requires access to the shad
 
 ## Creating Datasets ##
 
-The MVE libraries as well as UMVE are designed to work on MVE datasets. An MVE dataset is simply a directory, that contains another `views/` directory with `.mve` files. Additionally, an optional bundle file `synth_0.out` may be located in the dataset directory. This bundle file (either in Photosynther or Noah Bundler format) is only used to retrieve the SfM points. Some algorithm, such as MVS algorithms, may require these points as well as the associated tracks (i.e. in which views a point is visible in).
+The MVE libraries as well as UMVE are designed to work on MVE datasets. An MVE dataset is simply a directory, that contains another `views/` directory with `.mve` files. Additionally, an optional bundle file `synth_0.out` may be located in the dataset directory. This bundle file (either in Photosynther or Noah Bundler format) is only used to retrieve the SfM points. Some algorithms, such as MVS algorithms, require these points as well as the associated tracks (i.e. a list of views in which a point is visible).
 
-The most convenient method to create MVE datasets is to use the `makescene` command line application, which is part of the MVE distribution. The `makescene` application is able to import images only (i.e. unbundled images), which will result in uninitialized camera parameters. (Uninitialized cameras have a focal length of zero.) Additionally, `makescene` can import from the Noah Bundler and the Photosynther format. When importing a Bundle, the application can optionally import the original images (the default behaviour is to import the undistorted images only).
+The most convenient method to create MVE datasets is to use `UMVE`. `UMVE`, however, can only import unregistered images (i.e. unbundled images) without camera parameters. (Uninitialized cameras have a focal length of zero.) 
+
+The `makescene` command line application, which is part of the MVE distribution, is also able to import unregistered images. Additionally, `makescene` can import from the VisualSFM, Noah Bundler and Photosynther format. When importing a Bundle, the application can optionally import the original images (the default behavior is to import the undistorted images only).
 
 There are other ways to create MVE datasets. The most flexible but also most involved method is to use the MVE API. This involves creating the dataset directory, the `views/` directory, optionally creating or copying the bundle file, and implementing a program that creates the views with the help of the `mve::View` class. You may want to look at the `makescene` application code and the API level documentation (see below).
 

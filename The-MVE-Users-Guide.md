@@ -19,7 +19,7 @@ To conclude, building and executing under Linux and OSX is as easy as:
 
     <download and untar>
     # cd mve
-    # make
+    # make -j6
     # cd apps/umve/
     # qmake && make -j6
     # ./umve

@@ -34,11 +34,11 @@ UMVE is the QT-based GUI front-end application for easy management of scenes, an
 
 Apart from UMVE, most time-consuming operations are also available as console applications and can be executed on systems without graphical user interface. One example is "dmrecon", which is the command line tool for MVS reconstruction.
 
-## Installing UMVE ##
+## Installing MVE ##
 
 Currently, there is no install procedure.
 
-MVE does not depend on any external files. UMVE only requires access to the shaders, and expects these files in the "shader" directory located next to the binary. If shaders cannot be loaded from the file system, built-in fallback shaders are used.
+MVE apps do not depend on any external files. UMVE only requires access to the shaders, and expects these files in the "shader" directory located next to the binary. If shaders cannot be loaded from the file system, built-in fallback shaders are used.
 
 ## Creating Datasets ##
 

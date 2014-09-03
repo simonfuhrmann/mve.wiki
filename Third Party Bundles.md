@@ -30,7 +30,7 @@ export INPUT_DIR="images/"
 export OUTPUT_DIR="output/"
 export CAMERA_FILE="$OPENMVG/src/software/SfM/cameraSensorWidth/cameraGenerated.txt"
 mkdir $OUTPUT_DIR
-openMVG_main_CreateList -i $INPUT_DIR -d CAMERA_FILE -o $OUTPUT_DIR/matches
+openMVG_main_CreateList -i $INPUT_DIR -d $CAMERA_FILE -o $OUTPUT_DIR/matches
 openMVG_main_computeMatches -i $INPUT_DIR -o $OUTPUT_DIR/matches
 openMVG_main_IncrementalSfM -i $INPUT_DIR -m $OUTPUT_DIR/matches -o $OUTPUT_DIR/outReconstruction
 ```

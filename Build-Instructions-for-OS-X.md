@@ -14,6 +14,7 @@
 
 * `libgomp` not found?
  * Remove the `OPENMP=-fopenmp` line from `Makefile.inc`
+ * Alternative: Temporary `export OPENMP=""` in your shell
 * Problems with `qmake`?
  * Use `brew link --force qt5`
  * Add `/usr/local/bin` to `/etc/paths` 

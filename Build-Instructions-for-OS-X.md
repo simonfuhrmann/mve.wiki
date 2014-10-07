@@ -5,7 +5,8 @@
 * Install MacOSX Command Line Tools for XCode (from https://developer.apple.com/downloads/)
 * Install homebrew (from http://mxcl.github.com/homebrew/)
  * `brew install git libpng jpeg libtiff qt5`
-* Clone MVE repository: `git clone git://github.com/simonfuhrmann/mve.git`
+* Clone MVE repository
+ * `git clone git://github.com/simonfuhrmann/mve.git`
 * Build MVE and UMVE
  * `cd mve; make`
  * `cd apps/umve; qmake; make; ./umve`

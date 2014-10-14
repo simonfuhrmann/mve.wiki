@@ -50,13 +50,13 @@ There are other ways to create MVE datasets. The most flexible but also most inv
 
 ## Reconstruction Pipeline ##
 
-Reconstructing datasets with MVE is usually done with the provided command line applications.
+Reconstructing datasets with MVE is usually done with the provided command line applications. Run any command line application without arguments for a documentation of the arguments.
 
 * `apps/sfmrecon/sfmrecon SCENE_DIR` runs Structure-from-Motion on the input images (this step can be omitted if a third party SfM output has been imported).
 * `apps/dmrecon/dmrecon -s2 SCENE_DIR` runs Multi-View Stereo and reconstructs one depth map for every image in the scene. The `-s2` argument instructs MVS to reconstruct on at scale 2, i.e. two times half-sized images. It is rarely useful to reconstruct at full resolution as it will produce less complete depth maps and at a much increased processing time.
 * `apps/scene2pset/scene2pset -ddepth-L2 -iundist-L2 -n -c -s SCENE_DIR pointset.ply` creates a huge point could by taking every sample from every depth map. The `-d` argument specifies the depth map to use, `-i` specifies the color image in order to color the point cloud, `-n -c -s` instructs the application to also generate normals, confidence and scale for every sample. This is required for FSSR, the surface reconstruction application.
 
-The resulting point cloud can be used for surface reconstruction with [http://www.gris.informatik.tu-darmstadt.de/projects/floating-scale-surface-recon/ FSSR].
+The resulting point cloud can be used for surface reconstruction with [FSSR](http://www.gris.informatik.tu-darmstadt.de/projects/floating-scale-surface-recon/).
 
 ## Contributions and Licensing ##
 

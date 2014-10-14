@@ -44,11 +44,19 @@ MVE apps do not depend on any external files. UMVE only requires access to the s
 
 The MVE libraries as well as UMVE are designed to work on MVE datasets. An MVE dataset is simply a directory, that contains another `views/` directory with `.mve` files. Additionally, an optional bundle file `synth_0.out` may be located in the dataset directory. This bundle file (either in Photosynther or Noah Bundler format) is only used to retrieve the SfM points. Some algorithms, such as MVS algorithms, require these points as well as the associated tracks (i.e. a list of views in which a point is visible).
 
-The most convenient method to create MVE datasets is to use `UMVE`. `UMVE`, however, can only import unregistered images (i.e. unbundled images) without camera parameters. (Uninitialized cameras have a focal length of zero.) 
-
-The `makescene` command line application, which is part of the MVE distribution, is also able to import unregistered images. Additionally, `makescene` can import a bundled scene from a few third party SfM applications. See [[Third Party Bundles]] for details. When importing a Bundle, `makescene` can optionally import the original images (the default behavior is to import the undistorted images only).
+The `makescene` command line application, which is part of the MVE distribution, can be used to import unregistered images or the output of a few third party SfM applications (see [[Third Party Bundles]] for details). Another method to import unregistered images is to use `UMVE`.
 
 There are other ways to create MVE datasets. The most flexible but also most involved method is to use the MVE API. This involves creating the dataset directory, the `views/` directory, optionally creating or copying the bundle file, and implementing a program that creates the views with the help of the `mve::View` class. You may want to look at the `makescene` application code and the API level documentation (see below).
+
+## Reconstruction Pipeline ##
+
+Reconstructing datasets with MVE is usually done with the provided command line applications.
+
+* `apps/sfmrecon/sfmrecon SCENE_DIR` runs Structure-from-Motion on the input images (this step can be omitted if a third party SfM output has been imported).
+* `apps/dmrecon/dmrecon -s2 SCENE_DIR` runs Multi-View Stereo and reconstructs one depth map for every image in the scene. The `-s2` argument instructs MVS to reconstruct on at scale 2, i.e. two times half-sized images. It is rarely useful to reconstruct at full resolution as it will produce less complete depth maps and at a much increased processing time.
+* `apps/scene2pset/scene2pset -ddepth-L2 -iundist-L2 -n -c -s SCENE_DIR pointset.ply` creates a huge point could by taking every sample from every depth map. The `-d` argument specifies the depth map to use, `-i` specifies the color image in order to color the point cloud, `-n -c -s` instructs the application to also generate normals, confidence and scale for every sample. This is required for FSSR, the surface reconstruction application.
+
+The resulting point cloud can be used for surface reconstruction with [http://www.gris.informatik.tu-darmstadt.de/projects/floating-scale-surface-recon/ FSSR].
 
 ## Contributions and Licensing ##
 

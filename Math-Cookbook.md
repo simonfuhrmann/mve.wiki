@@ -2,11 +2,13 @@
 
 ## Camera Conventions ##
 
-The MVE camera conventions use common textbook notation, e.g. from the book "Multiple View Geometry in Computer Vision" by Hartley and Zisserman. The projection of a 3D point `X` in space on the image plane works as follows:
+The MVE camera conventions use common textbook notation, e.g. from the book "Multiple View Geometry in Computer Vision" by Hartley and Zisserman. The projection of a 3D point `X` in world coordinates to a 2D point `x` on the image plane in homogeneous coordinates computes as follows:
 
     x = K * (R * X + t)
 
-where `K` is the calibration matrix, `R` is the world to camera rotation matrix, and `t` is the camera translation vector. `R` and `t` are referred to as extrinsic camera parameters. The calibration matrix is assembled from quantities referred to as intrinsic camera parameters.
+where `K` is the calibration matrix, `R` is the world to camera rotation matrix, and `t` is the camera translation vector. `R` and `t` are referred to as extrinsic camera parameters. The calibration matrix `K` is assembled from quantities referred to as intrinsic camera parameters, described below. The inverse projection from a 2D image `x` coordinate in homogeneous coordinates to a 3D point in world coordinates with respect to a depth `d` is computed as:
+
+    X = R<sup>T</sup> * (K<sup>T</sup> * x * d - t)
 
 ### Extrinsic Parameters ###
 

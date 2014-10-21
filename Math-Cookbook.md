@@ -6,7 +6,7 @@ The MVE camera conventions use common textbook notation, e.g. from the book "Mul
 
     x = K * (R * X + t)
 
-where `K` is the calibration matrix, `R` is the world to camera rotation matrix, and `t` is the camera translation vector. `R` and `t` are referred to as extrinsic camera parameters. The calibration matrix `K` is assembled from quantities referred to as intrinsic camera parameters, described below. The inverse projection from a 2D image `x` coordinate in homogeneous coordinates to a 3D point in world coordinates with respect to a depth `d` is computed as:
+where `K` is the calibration matrix, `R` is the world to camera rotation matrix, and `t` is the camera translation vector. `R` and `t` are referred to as extrinsic camera parameters. The calibration matrix `K` is assembled from quantities referred to as intrinsic camera parameters, described below. The inverse projection from a 2D image coordinate `x` in homogeneous coordinates to a 3D point in world coordinates with respect to a depth `d` is computed as:
 
     X = R^T * (K^-1 * x * d - t)
 

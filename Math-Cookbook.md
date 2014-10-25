@@ -20,12 +20,8 @@ The extrinsic parameters perform a transformation into the camera coordinate sys
 
 ### Intrinsic Parameters ###
 
-The calibration matrix is composed of the focal length of the camera, the principal point of the image plane, and the pixel aspect ratio. The focal length is normalized in the following way: Suppose the longer side of the image plane has length 1 in 3D space. Then the normalized focal length is the orthogonal distance from the camera center to the image plane. For example, the normalized focal length of a 35mm lens projecting on a 35mm sensor is 1.
-
-TODO: Insert illustration how the normalized focal length is defined.
+The calibration matrix is composed of the focal length of the camera, the principal point of the image plane, and the pixel aspect ratio. The focal length is normalized in the following way: Suppose the longer side of the image plane has length 1 in 3D space. Then the normalized focal length is the orthogonal distance from the camera center to the image plane. For example, the normalized focal length of a 70mm lens projecting on a 35mm sensor is 2.
 
 For a 3D point `X'` in camera coordinates, the projection on the image plane is computed as `x = p(K * X')` where `p(x')` is a function that performs the central projection, i.e. divides by the third coordinate in order to get a point on the image plane at distance 1 from the camera center.
-
-TODO: Insert illustration how 3D points are projected on the image plane.
 
 The calibration matrix `K` can directly be defined such that image coordinates are obtained. This is done by scaling the focal length with the largest dimension, i.e. with `max(width, height)`, and setting the principal point to `width / 2` and `height / 2` respectively. This yields continuous coordinates on the image plane between (0,0) and (width, height). The center of pixel (0,0) is at (0.5, 0.5), i.e. the obtained coordinates on the image plane need to be subtracted by (0.5, 0.5) to obtain pixel coordinates.

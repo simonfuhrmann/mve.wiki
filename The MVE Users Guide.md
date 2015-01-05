@@ -26,6 +26,10 @@ To conclude, building and executing under Linux and OSX is as easy as:
 
 See also [[Build Instructions for OS X]] and [[Build Instructions for Windows]].
 
+### Troubleshooting ###
+
+* If UMVE does not show icons, SVG support for Qt is missing. Search for packages like "libqt5svg5", "qt5-qtsvg", etc...
+
 ## Running UMVE ##
 
 MVE is bundled with a few applications. Most of these applications operate on MVE scenes, which need to be created beforehand. MVE scenes may be created using the `makescene` application, see Creating Datasets below. Other applications can be executed without a scene, such as the "meshconvert" application. However, there is lots of functionality in the libraries which is not directly accessible via applications.

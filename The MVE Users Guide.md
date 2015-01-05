@@ -28,7 +28,7 @@ See also [[Build Instructions for OS X]] and [[Build Instructions for Windows]].
 
 ### Troubleshooting ###
 
-* If UMVE does not show icons, SVG support for Qt is missing. Search for packages like "libqt5svg5", "qt5-qtsvg", etc...
+* If UMVE does not show icons, SVG support for Qt is missing. Search for packages like `libqt5svg5`, `qt5-qtsvg`, etc...
 
 ## Running UMVE ##
 
@@ -36,7 +36,7 @@ MVE is bundled with a few applications. Most of these applications operate on MV
 
 UMVE is the QT-based GUI front-end application for easy management of scenes, and requires `qmake` for the building process. Note that also UMVE does not support creation of scenes. Use "makescene" for that.
 
-Apart from UMVE, most time-consuming operations are also available as console applications and can be executed on systems without graphical user interface. One example is "dmrecon", which is the command line tool for MVS reconstruction.
+All steps of the pipeline are also available as console applications and can be executed on systems without graphical user interface. One example is `dmrecon`, which is the command line tool for MVS reconstruction.
 
 ## Installing MVE ##
 

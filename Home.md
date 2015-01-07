@@ -21,7 +21,7 @@ The MVE libraries support the following features:
 
 * A view container to aggregate per-view attributes (such as camera parameters), images of arbitrary size and type, and arbitrary data embeddings.
 * Scene management which aggregates multiple views.
-* An incremental Structure-from-Motion system.
+* An incremental Structure-from-Motion system, plus support to import from external applications such as [Noah Snavely's Bundler](http://phototour.cs.washington.edu/bundler/), [VisualSfM](http://ccwu.me/vsfm/) and [OpenMVG](http://imagine.enpc.fr/~moulonp/openMVG/), using the `makescene` application.
 * A Multi-View Stereo library implementing the reconstruction algorithm from [&#91;GSC+07&#93;](http://www.gris.informatik.tu-darmstadt.de/~mgoesele/projects.html#MVSCPC).
 * Image data type with loaders, writers and various image processing tools. Supported file types are PNG, JPG, TIFF, PFM and PPM.
 * Mesh data type with loaders, writers and various mesh processing tools. Supported file types are OFF, PLY and PBRT.
@@ -36,19 +36,13 @@ The UMVE application supports the following features:
 * Loading and rendering of triangle meshes.
 * Triangulation of depth maps.
 
-Note: MVE supports [[Structure from Motion]] scene reconstruction from a set of input photographs. Additionally, it also supports SfM import from external applications, such as [Noah Snavely's Bundler](http://phototour.cs.washington.edu/bundler/), [VisualSfM](http://ccwu.me/vsfm/) and [OpenMVG](http://imagine.enpc.fr/~moulonp/openMVG/). The bundler output can be converted to an MVE scene using the `makescene` command line application, which is included in the distribution.
+Rudimentary Python bindings are available [here](https://github.com/davll/py-mve).
 
-Note: MVE does not yet include code to create a global surface mesh by combining several depth maps. Please refer to code provided with the following papers:
+Note: MVE does not yet include code to create a global surface mesh by combining several depth maps. Please refer to the code provided by the following paper:
 
 * [Floating Scale Surface Reconstruction](http://www.gris.informatik.tu-darmstadt.de/projects/floating-scale-surface-recon/)<br/>
   Simon Fuhrmann and Michael Goesele<br/>
   In: ACM Transactions on Graphics (Proceedings of ACM SIGGRAPH 2014), Vancouver, Canada, 2014.
-* [Surface Reconstruction from Multi-Resolution Sample Points](http://www.gris.informatik.tu-darmstadt.de/projects/multires-surface-recon/)<br/>
-  Patrick Mücke, Ronny Klowsky and Michael Goesele<br/>
-  In: Proceedings of Vision, Modeling, and Visualization (VMV 2011), Berlin, Germany, October 4-6, 2011.
-* [Fusion of Depth Maps with Multiple Scales](http://www.gris.informatik.tu-darmstadt.de/projects/multiscale-depthmap-fusion/)<br/>
-  Simon Fuhrmann and Michael Goesele<br/>
-  In: ACM Transactions on Graphics (Proceedings of ACM SIGGRAPH Asia 2011), Hong Kong, China, 2011.
 
 ## Datasets ##
 

@@ -21,6 +21,7 @@ The MVE libraries support the following features:
 
 * A view container to aggregate per-view attributes (such as camera parameters), images of arbitrary size and type, and arbitrary data embeddings.
 * Scene management which aggregates multiple views.
+* An incremental Structure-from-Motion system.
 * A Multi-View Stereo library implementing the reconstruction algorithm from [&#91;GSC+07&#93;](http://www.gris.informatik.tu-darmstadt.de/~mgoesele/projects.html#MVSCPC).
 * Image data type with loaders, writers and various image processing tools. Supported file types are PNG, JPG, TIFF, PFM and PPM.
 * Mesh data type with loaders, writers and various mesh processing tools. Supported file types are OFF, PLY and PBRT.
@@ -35,10 +36,13 @@ The UMVE application supports the following features:
 * Loading and rendering of triangle meshes.
 * Triangulation of depth maps.
 
-Note: UMVE does not yet support [[Structure from Motion]] scene reconstruction from a set of input photographs. This is typically done using an external application, like [Noah Snavely's Bundler](http://phototour.cs.washington.edu/bundler/). The bundler output can then be converted to a MVE scene using the `makescene` command line application, which is included in the distribution. Specific importers for other input formats can easily be implemented using the MVE API.
+Note: MVE supports [[Structure from Motion]] scene reconstruction from a set of input photographs. Additionally, it also supports SfM import from external applications, such as [Noah Snavely's Bundler](http://phototour.cs.washington.edu/bundler/), [VisualSfM](http://ccwu.me/vsfm/) and [OpenMVG](http://imagine.enpc.fr/~moulonp/openMVG/). The bundler output can be converted to an MVE scene using the `makescene` command line application, which is included in the distribution.
 
-Note: MVE does not yet include code to create a global surface mesh by combining several depth maps (e.g. the depth maps produced by the integrated multi-view stereo algorithm). For these topics we refer you to the project websites for the following papers:
+Note: MVE does not yet include code to create a global surface mesh by combining several depth maps. Please refer to code provided with the following papers:
 
+* [Floating Scale Surface Reconstruction](http://www.gris.informatik.tu-darmstadt.de/projects/floating-scale-surface-recon/)<br/>
+  Simon Fuhrmann and Michael Goesele<br/>
+  In: ACM Transactions on Graphics (Proceedings of ACM SIGGRAPH 2014), Vancouver, Canada, 2014.
 * [Surface Reconstruction from Multi-Resolution Sample Points](http://www.gris.informatik.tu-darmstadt.de/projects/multires-surface-recon/)<br/>
   Patrick Mücke, Ronny Klowsky and Michael Goesele<br/>
   In: Proceedings of Vision, Modeling, and Visualization (VMV 2011), Berlin, Germany, October 4-6, 2011.

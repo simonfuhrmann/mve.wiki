@@ -63,3 +63,20 @@ The BLOB file format starts with the signature `89 4D 56 45 5F 42 4C 4F 42 0A` (
 * `0A`: A Unix newline character.
 
 What follows is the size of the blob as a binary 64-bit unsigned integer, followed by the binary BLOB data.
+
+## The `synth_0.out` SfM format ##
+
+The SfM format is ASCII. It contains the file signature `drews 1.0` followed by a newline, followed by the number of cameras and features points. Then five lines make up a single camera. After all cameras, three lines for every point follows.
+
+    drews 1.0
+    <num_cameras> <num_features>
+    <cam 1 line 1> // Focal length, Radial distortion: f rd1 rd2
+    <cam 1 line 2> // Rotation matrix row 1: r11 r12 r13
+    <cam 1 line 3> // Rotation matrix row 2: r21 r22 r23
+    <cam 1 line 4> // Rotation matrix row 3: r31 r32 r33
+    <cam 1 line 5> // Translation vector: t1 t2 t3
+    ...
+    <point 1 position> // x y z (floats)
+    <point 1 color> // r g b (uchars)
+    <point 1 visibility> // <list length (uint)> ( <img id (uint)> <sift id (uint)> <reproj. quality (float)> ) ...
+    ...

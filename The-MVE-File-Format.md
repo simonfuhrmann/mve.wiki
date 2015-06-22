@@ -45,7 +45,7 @@ The `meta.ini` file contains arbitrary key/value pairs which can be used to stor
 
 These fields should be fairly self-explanatory. `focal_length` is normalized and independent of image size (i.e., the focal length in pixels divided by the larger side). The `pixel_aspect` is the pixel width divided by the pixel height. The `principal_point` is also normalized and independent of the image size.
 
-## The `.mvei` image file format ##
+## The `.mvei` image format ##
 
 The MVE image file format starts with the signature `89 4D 56 45 5F 49 4D 41 47 45 0A` (hex).
 
@@ -55,7 +55,7 @@ The MVE image file format starts with the signature `89 4D 56 45 5F 49 4D 41 47 
 
 What follows is binary signed 32-bit integers for width, height and channels, and the type. The type corresponds to the `mve::ImageType` enum. Then the binary image data follows.
 
-## The `.blob` file format ##
+## The `.blob` binary format ##
 
 The BLOB file format starts with the signature `89 4D 56 45 5F 42 4C 4F 42 0A` (hex).
 

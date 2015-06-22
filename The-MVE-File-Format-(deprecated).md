@@ -1,5 +1,7 @@
 > [Wiki Home](Home) ▸ **The MVE File Format (deprecated)**
 
+The `.mve` file format is deprecated in favor of a new `.mve` directory format. The new format has several advantages, such as addition of images or meta data change without rewriting the whole view, compression in form of JPEG and PNG images, and more robust inter-process behavior. It can lead to longer scene loading times, but results in much faster write operations.
+
 ## The Scene Format ##
 
 MVE associates scenes with directories in the file system. The name of the directory is treated as the name of the scene. Views are stored inside `.mve` files in a sub-directory `views/` in the scene directory. Scene structure, e.g. [[Structure from Motion]] points, is read from a file which is historically called `synth_0.out` in the scene directory. The user is free to create further files and directories for own purposes.

@@ -46,12 +46,12 @@ These fields should be fairly self-explanatory. `focal_length` is normalized and
 
 ## The `.mvei` image file format ##
 
-The MVEI file format starts with the file signature `89 4D 56 45 5F 49 4D 41 47 45 0A` (hex).
+The MVE image file format starts with the file signature `89 4D 56 45 5F 49 4D 41 47 45 0A` (hex).
 
 * `89`: Has the high bit set to discriminate from text files.
-* `4D 56 45 5F 49 4D 41 47 45`: The letters ''MVE_IMAGE'' in ASCII to discriminate the file in a text editor.
+* `4D 56 45 5F 49 4D 41 47 45`: The ASCII letters `MVE_IMAGE`.
 * `0A`: A Unix newline character.
 
-What follows is binary signed 32-bit integers for width, height and channels. The type is also encoded as signed 32-bit integer and corresponds to the `mve::ImageType` enum.
+What follows is binary signed 32-bit integers for width, height and channels, and the type. The type corresponds to the `mve::ImageType` enum.
 
 ## The `.blob` file format ##

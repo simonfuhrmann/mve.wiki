@@ -15,7 +15,7 @@ MVE associates scenes with directories in the file system. The name of the direc
 
 The format of these files is now described in more detail.
 
-## The MVE File Format ##
+## The MVE File Format (deprecated) ##
 
 MVE files contain a file format to store views for the [[Multi View Environment]]. Each file is a multi-object container and may contain images of arbitrary size and data type, and data embeddings for arbitrary (binary) data, for example to store EXIF tags. A view also contains meta data described using a set of pre-defined key/value pairs.
 

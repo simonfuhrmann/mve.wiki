@@ -23,6 +23,7 @@ Every view is represented in a directory, e.g., `view_0000.mve`, a sub-directory
 * `view_0000.mve/meta.ini`
 * `view_0000.mve/original.jpg`
 * `view_0000.mve/undistorted.png`
+* `view_0000.mve/depth-L2.mvei`
 * `view_0000.mve/exif.blob`
 
 Allowed image formats inside a view are JPEG (for 1 or 3 channel 8-bit images), PNG (for 1, 2, 3 and 4 channel 8-bit images) and MVEI (arbitrary number of channels or type). Note that MVE never writes JPEG files except if they can be copied (e.g. when importing images) without loss of quality. JPEG images that are changed and saved will be converted to a lossless format.

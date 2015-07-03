@@ -17,7 +17,7 @@ The format of these files and directories is now described in more detail.
 
 ## The View Directory Format ##
 
-Every view is represented in a directory, e.g., `view_0000.mve`, a sub-directory in the `views/ directory. Every view contains a `meta.ini` file with arbitrary key/value pairs. This file also contains the camera parameters. All other files are considered images or BLOBS (arbitrary binary data). Example view directory:
+Every view is represented in a directory, e.g., `view_0000.mve`, a sub-directory in the `views/` directory. Every view contains a `meta.ini` file with arbitrary key/value pairs. This file also contains the camera parameters. All other files are considered images or BLOBS (arbitrary binary data). Example view directory:
 
 * `view_0000.mve/`
 * `view_0000.mve/meta.ini`

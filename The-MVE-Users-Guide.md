@@ -2,13 +2,13 @@
 
 ## Building MVE and UMVE ##
 
-<b>Building the libraries and applications.</b> In order to build the libraries, type `make` in the base path or in the `libs/` directory. Note that the "ogl" library is required for UMVE, but most applications do not require that library. (In fact, as of now, only UMVE requires this library.) Building this library will fail on systems without OpenGL, and this is fine as long as "ogl" is not required.
+<b>Libraries and Applications.</b> In order to build the libraries, type `make` in the base path or in the `libs/` directory. Note that the "ogl" library is required for UMVE, but most applications do not require that library. (In fact, as of now, only UMVE requires this library.) Building this library will fail on systems without OpenGL, and this is fine as long as "ogl" is not required.
 
     $ git clone https://github.com/simonfuhrmann/mve.git
     $ cd mve
     $ make -j8  # This builds the libraries and the apps.
 
-<b>Building the user interface UMVE:</b> MVE can be operated without UMVE using the command line tools. However, UMVE is useful for inspecting the results of reconstruction steps. UMVE is a Qt-based application and `qmake` is used as build system. To build and execute it, run:
+<b>User Interface UMVE:</b> MVE can be operated without UMVE using the command line tools. However, UMVE is useful for inspecting the results of reconstruction steps. UMVE is a Qt-based application and `qmake` is used as build system. To build and execute it, run:
 
     $ cd apps/umve/
     $ qmake && make -j8

@@ -39,7 +39,7 @@ Currently, there is no install procedure. MVE apps do not depend on any external
 
 The MVE image-based reconstruction pipeline is composed of the following components:
 
-* Creating a dataset, by converting the input photos into [[The MVE File Format]].
+* Creating a dataset, by converting the input photos into the [[MVE File Format]].
 * [[Structure from Motion]], which reconstructs the camera parameters of the input photos.
 * [[Multi-View Stereo]], which reconstructs dense depth maps for each image.
 * [[Surface Reconstruction]], which reconstructs a surface mesh from the depth maps.

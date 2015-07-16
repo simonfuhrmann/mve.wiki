@@ -2,7 +2,7 @@
 
 ## Building MVE and UMVE ##
 
-<b>Download and Building:</b> In order to build the libraries, type `make` in the base path. Note that the "ogl" requires OpenGL and is used by UMVE, but most applications do not require that library. Building this library will fail on systems without OpenGL, and this is fine as long as "ogl" is not required.
+<b>Download and Building:</b> In order to build the libraries, type `make` in the base path. Note that the `ogl` library requires OpenGL (only used by UMVE), but most applications do not require that library. Building this library will fail on systems without OpenGL, and this is fine as long as "ogl" is not required.
 
     $ git clone https://github.com/simonfuhrmann/mve.git
     $ cd mve
@@ -65,7 +65,7 @@ There are more advanced ways to create MVE datasets using the MVE API. This invo
 
 ### Structure from Motion ###
 
-If `makescene` has been used to import from an existing Structure-from-Motion (SfM) reconstruction, this step can be omitted. The `sfmrecon` command line application runs the SfM reconstruction on the input images. See [[Structure from Motion]] for more details.
+If `makescene` has been used to import from an existing Structure from Motion (SfM) reconstruction, this step can be omitted. The `sfmrecon` command line application runs the SfM reconstruction on the input images. See [[Structure from Motion]] for more details.
 
 Note: Call any application without arguments to see the documentation. 
 

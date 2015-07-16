@@ -24,7 +24,7 @@ System requirements to compile and run MVE or UVME are:
 * libjpeg (for MVE, http://www.ijg.org/)
 * libpng (for MVE, http://www.libpng.org/pub/png/libpng.html)
 * libtiff (for MVE, http://www.libtiff.org/)
-* OpenGL (for libogl in MVE and UMVE)
+* OpenGL (for `libogl` in MVE and UMVE)
 * Qt 5 (for UMVE, http://qt.nokia.com)
 
 See also [[Build Instructions for OS X]] and [[Build Instructions for Windows]].
@@ -55,19 +55,19 @@ The following commands are a typical invocation of the pipeline. Read on for mor
     $ fssrecon <scene-dir>/pset-L2.ply <scene-dir>/surface-L2.ply
     $ meshclean -t10 <scene-dir>/surface-L2.ply <scene-dir>/surface-L2-clean.ply
 
+Note: Call any application without arguments to see the documentation.
+
 ### Creating a Dataset ###
 
 The MVE libraries as well as UMVE are designed to work on MVE datasets. An MVE dataset is simply a directory, that contains another `views/` directory. A bundle file `synth_0.out` as well as other files may be placed in the dataset directory during the process.
 
-The `makescene` command line application is used to convert input photos to an MVE scene. Don't worry. Your original photos are untouched. `makescene` also supports to import from a few third party Structure from Motion applications (see [[Third Party Bundles]] for details). Another method to create a new scene and import photos is to use UMVE.
+The `makescene` command line application is used to convert input photos to an MVE scene. Don't worry, your original photos are untouched. `makescene` also supports to import from a few third party Structure from Motion applications (see [[Third Party Bundles]] for details). Another method to create a new scene and import photos is to use UMVE.
 
 There are more advanced ways to create MVE datasets using the MVE API. This involves creating the dataset directory, the `views/` directory, and implementing a program that creates the views with the help of the `mve::View` class. You may want to look at the `makescene` application code and the API level documentation.
 
 ### Structure from Motion ###
 
 If `makescene` has been used to import from an existing Structure from Motion (SfM) reconstruction, this step can be omitted. The `sfmrecon` command line application runs the SfM reconstruction on the input images. See [[Structure from Motion]] for more details.
-
-Note: Call any application without arguments to see the documentation. 
 
 ### Multi-View Stereo ###
 

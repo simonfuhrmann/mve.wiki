@@ -1,8 +1,8 @@
 > [Wiki Home](Home) ▸ [[The MVE Developers Guide]] ▸ **Support and Updates**
 
-## 2015-07-16 -- Replacing util::RefPtr with std::shared_ptr ##
+## 2015-07-16 -- Replacing `util::RefPtr` with `std::shared_ptr` ##
 
-The MVE implementation of `util::RefPtr` has been replaced with the C++11 implementation `std::shared_ptr`. The implementation is different in that it does not allow the implicit casts between pointers, and an explicit cast may be necessary. Consider the following example, where `duplicate()` returns a `mve::BaseImage::Ptr`.
+The MVE implementation of `util::RefPtr` has been replaced with the C++11 implementation `std::shared_ptr`. The implementation is different in that it does not allow the implicit casts between pointers, and an explicit cast is necessary. Consider the following example, where `duplicate()` returns a `mve::BaseImage::Ptr`.
 
     // The following will fail now because ImageBase::Ptr cannot be converted to FloatImage::Ptr.
     FloatImage::Ptr image = float_image->duplicate();

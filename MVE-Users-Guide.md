@@ -25,7 +25,7 @@ System requirements to compile and run MVE or UVME are:
 * libpng (for MVE, http://www.libpng.org/pub/png/libpng.html)
 * libtiff (for MVE, http://www.libtiff.org/)
 * OpenGL (for libogl in MVE and UMVE)
-* Qt 4 or 5 (for UMVE, http://qt.nokia.com)
+* Qt 5 (for UMVE, http://qt.nokia.com)
 
 See also [[Build Instructions for OS X]] and [[Build Instructions for Windows]].
 

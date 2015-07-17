@@ -1,4 +1,4 @@
-> [Wiki Home](Home) ▸ **The MVE Developers Guide**
+> [Wiki Home](Home) ▸ **MVE Developers Guide**
 
 ## API Level Documentation ##
 

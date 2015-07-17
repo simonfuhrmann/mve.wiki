@@ -46,7 +46,7 @@ The `ID` field is a unique numeric identifier for the view within the scene. `NA
 * `camera-ext TRANS_X TRANS_Y TRANS_Z ROT_1 ROT_2 ROT_3 ROT_4 ROT_5 ROT_6 ROT_7 ROT_8 ROT_9`
 * `camera-int FOCAL_LENGTH RAD_DISTORT_1 RAD_DISTORT_2 PIXEL_ASPECT PRINCIPAL_POINT_X PRINCIPAL_POINT_Y`
 
-The 3x3 rotation matrix `ROT` represents the world-to-camera rotation matrix is given in row-wise order. The only required intrinsic parameter is the focal length. See [[MVE Math Cookbook]] for details how these parameters are used. 
+The 3x3 rotation matrix `ROT` represents the world-to-camera rotation matrix is given in row-wise order. The only required intrinsic parameter is the focal length. See [[Math Cookbook]] for details how these parameters are used. 
 
 ### Embeddings ###
 

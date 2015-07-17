@@ -1,4 +1,4 @@
-> [Wiki Home](Home) ▸ [[The MVE Developers Guide]] ▸ Code Example: Iterate over Images in a Scene
+> [Wiki Home](Home) ▸ [[MVE Developers Guide]] ▸ Code Example: Iterate over Images in a Scene
 
 ```c++
 #include "mve/scene.h"

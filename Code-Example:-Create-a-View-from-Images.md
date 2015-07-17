@@ -1,4 +1,4 @@
-> [Wiki Home](Home) ▸ [[The MVE Developers Guide]] ▸ Code Example: Create a View from Images
+> [Wiki Home](Home) ▸ [[MVE Developers Guide]] ▸ Code Example: Create a View from Images
 
 ```c++
 #include "mve/image.h"

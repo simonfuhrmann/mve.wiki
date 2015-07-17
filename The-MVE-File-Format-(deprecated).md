@@ -1,6 +1,6 @@
-> [Wiki Home](Home) ▸ **The MVE File Format (deprecated)**
+> [Wiki Home](Home) ▸ **MVE File Format (deprecated)**
 
-The `.mve` file format is deprecated in favor of a new `.mve` directory format. The new format has several advantages, such as addition of images or meta data change without rewriting the whole view, compression in form of JPEG and PNG images, and more robust inter-process behavior. It can lead to longer scene loading times, but results in much faster write operations. The new format is described here: [[The MVE File Format]].
+The `.mve` file format is deprecated in favor of a new `.mve` directory format. The new format has several advantages, such as addition of images or meta data change without rewriting the whole view, compression in form of JPEG and PNG images, and more robust inter-process behavior. It can lead to longer scene loading times, but results in much faster write operations. The new format is described here: [[MVE File Format]].
 
 ## The Scene Format (deprecated) ##
 

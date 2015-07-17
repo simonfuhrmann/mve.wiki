@@ -1,4 +1,4 @@
-> [Wiki Home](Home) ▸ **The MVE File Format**
+> [Wiki Home](Home) ▸ **MVE File Format**
 
 This page describes the new MVE scene format which uses one directory for each view. The deprecated `.mve` file format is documented here: [[The MVE File Format (deprecated)]].
 

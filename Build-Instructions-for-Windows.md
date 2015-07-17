@@ -1,4 +1,4 @@
-> [Wiki Home](Home) ▸ [[The MVE Users Guide]] ▸ **Build Instructions for Windows**
+> [Wiki Home](Home) ▸ [[MVE Users Guide]] ▸ **Build Instructions for Windows**
 
 # Building on Windows #
 Building MVE on Windows is possible, but unsupported. There are a few issues when compiling with Visual Studio which have been patched in the "cmake" branch of Andre Schulz' fork of MVE (https://github.com/andre-schulz/mve.git). A list of patched issues follows:

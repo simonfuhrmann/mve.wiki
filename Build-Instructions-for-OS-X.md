@@ -1,4 +1,4 @@
-> [Wiki Home](Home) ▸ [[The MVE Users Guide]] ▸ **Build Instructions for OS X**
+> [Wiki Home](Home) ▸ [[MVE Users Guide]] ▸ **Build Instructions for OS X**
 
 ## General build instructions
 

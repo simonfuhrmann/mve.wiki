@@ -1,4 +1,4 @@
-> [Wiki Home](Home) ▸ [[The MVE Developers Guide]] ▸ **Support and Updates**
+> [Wiki Home](Home) ▸ [[MVE Developers Guide]] ▸ **Support and Updates**
 
 ## 2015-07-16 -- Replacing `util::RefPtr` with `std::shared_ptr` ##
 

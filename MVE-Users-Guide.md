@@ -1,4 +1,4 @@
-> [Wiki Home](Home) ▸ **The MVE Users Guide**
+> [Wiki Home](Home) ▸ **MVE Users Guide**
 
 ## Building MVE and UMVE ##
 

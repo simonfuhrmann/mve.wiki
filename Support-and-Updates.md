@@ -2,7 +2,7 @@
 
 ## 2015-07-19 -- New `mve::View` API ##
 
-The `mve::View` class has been completely redesigned. Each view is now represented using one directory in the file system instead of just a single file. The API has not been not significantly changed:
+The `mve::View` class has been completely redesigned. Each view is now represented using one directory in the file system instead of just a single file. The API was not significantly changed:
 
 * `MVEFileProxy` is gone. Instead, `View::ImageProxy` and `View::BlobProxy` are provided.
 * `MVEFileMeta` is gone. Instead, `View::MetaData` is provided which features a more flexible key/value management.

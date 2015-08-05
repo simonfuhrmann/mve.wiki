@@ -1,9 +1,9 @@
 > **Wiki Home**
 
 ## View Format Changed! ##
-| ![Warning](http://kmgerich.com/archive/images/warning.png) | **With the release of MVE 2, the view file format has changed** |
+<p align="center">![Warning](http://kmgerich.com/archive/images/warning.png)</p>
 
-Previously, one view was a single file. In the new format, views are directories with one file per embedding, and a meta data file with key/value pairs. The `viewupgrade` app can be used to upgrade your datasets to the new format. Be sure to make backups of important data! See [[MVE File Format]] for more details on the new format.
+**With the release of MVE 2, the view file format has changed.** Previously, one view was a single file. In the new format, views are directories with one file per embedding, and a meta data file with key/value pairs. The `viewupgrade` app can be used to upgrade your datasets to the new format. Be sure to make backups of important data! See [[MVE File Format]] for more details on the new format.
 
 ## Welcome to the MVE wiki! ##
 

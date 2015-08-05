@@ -1,5 +1,9 @@
 > **Wiki Home**
 
+<div style="background-color: #ffdddd; border: 12pt solid black;">
+With the release of MVE 2, the view file format has changed. Previously, one view was a single file. In the new format, views are directories with one file per embedding, and a meta data file with key/value pairs. The `viewupgrade` app can be used to upgrade your datasets to the new format. Be sure to make backups of important data!
+</div>
+
 ## Welcome to the MVE wiki! ##
 
 The Multi-View Environment is an effort to ease the work with multi-view datasets and to support the development of algorithms based on multiple views, such as Multi-View Stereo or Photometric Stereo. The project is initiated and maintained by [Michael Goesele's research group](http://www.gris.tu-darmstadt.de/research/captreal/index.en.htm) at the [TU Darmstadt](http://www.tu-darmstadt.de/index.en.jsp).

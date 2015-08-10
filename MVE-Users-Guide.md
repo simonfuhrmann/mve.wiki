@@ -67,11 +67,11 @@ There are more advanced ways to create MVE datasets using the MVE API. This invo
 
 ### Structure from Motion ###
 
-If `makescene` has been used to import from an existing Structure from Motion (SfM) reconstruction, this step can be omitted. The `sfmrecon` command line application runs the SfM reconstruction on the input images. See [[Structure from Motion]] for more details.
+If `makescene` has been used to import from an existing Structure from Motion (SfM) reconstruction, this step can be omitted. The `sfmrecon` command line application runs the SfM reconstruction on the input images. In some cases, `sfmrecon` selects an unsuitable initial pair and then fails to triangulate any tracks. In these cases, try manually selecting an initial pair with the `--initial-pair` command line option. See [[Structure from Motion]] for more details.
 
 ### Multi-View Stereo ###
 
-The `dmrecon` application runs Multi-View Stereo (MVS) to reconstruct a depth map for every input image. MVS automatically chooses a resolution for the depth maps. It is rarely useful to reconstruct at full resolution as it will produce less complete depth maps with more noise at a highly increased processing time. This behavior can be changed using options. See [[Multi-View Stereo]] for more details.
+The `dmrecon` application runs Multi-View Stereo (MVS) to reconstruct a depth map for every input image. MVS automatically chooses a resolution for the depth maps. It is rarely useful to reconstruct at full resolution as it will produce less complete depth maps with more noise at a highly increased processing time. This behavior can be changed using the `--scale` and `--max-pixels` options. See [[Multi-View Stereo]] for more details.
 
 ### Surface Reconstruction ###
 

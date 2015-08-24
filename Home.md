@@ -1,4 +1,4 @@
-> **Wiki Home**
+> **Wiki Home** [![Build Status](https://travis-ci.org/simonfuhrmann/mve.svg?branch=master)](https://travis-ci.org/simonfuhrmann/mve)
 
 ## ![Warning](http://kmgerich.com/archive/images/warning-small.png) View Format Changed! ![Warning](http://kmgerich.com/archive/images/warning-small.png) ##
 

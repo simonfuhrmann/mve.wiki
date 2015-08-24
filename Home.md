@@ -50,6 +50,6 @@ Note: MVE does not yet include code to create a global surface mesh by combining
 
 A few example datasets can be found [here](http://www.gris.informatik.tu-darmstadt.de/projects/multiview-environment/datasets.html).
 
-## Contact and License ##
+## License ##
 
 All source files are distributed under the BSD 3-Clause License unless otherwise noted in the source file. Some files are distributed under the GPL 3 license, and programs that include or link to those files are subject to the GPL 3 license as well.

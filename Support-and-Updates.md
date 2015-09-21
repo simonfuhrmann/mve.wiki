@@ -1,5 +1,11 @@
 > [Wiki Home](Home) ▸ [[MVE Developers Guide]] ▸ **Support and Updates**
 
+## 2015-09-22 -- Refactored `mve::VertexInfoList` into `mve::MeshInfo` ##
+
+* The class `mve::VertexInfoList` has been renamed to `mve::MeshInfo`. 
+* The vertex classes are now available as, e.g., `mve::MeshInfo::VERTEX_CLASS_SIMPLE`. 
+* The per-vertex information `mve::MeshVertexInfo` is now available as `mve::MeshInfo::VertexInfo`.
+
 ## 2015-08-19 -- Changed the `prebundle.sfm` format ##
 
 The `prebundle.sfm` format stores viewport and pairwise matching information. The format has changed, because feature coordinates are now stored normalized. The old format can be upgraded using the `sceneupgrade` app.

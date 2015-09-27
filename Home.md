@@ -15,7 +15,7 @@ For further documentation, refer to these Wiki pages.
 * The [[MVE Users Guide]] (Building, running, licensing, etc.)
 * The [[MVE Developers Guide]] (API docs, unit tests, etc.)
 * The [[MVE File Format]] (File system layout of a scene)
-* The [FSSR Users Guide]] (Floating Scale Surface Reconstruction)
+* The [[FSSR Users Guide]] (Floating Scale Surface Reconstruction)
 * The [[Math Cookbook]] (Camera conventions, etc.)
 
 ## Features ##

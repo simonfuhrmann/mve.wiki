@@ -4,13 +4,13 @@
 
 This is a guideline how to use FSSR, the _Floating Scale Surface Reconstruction_ software accompanying the following paper:
 
-> Floating Scale Surface Reconstruction ([Website](http://tinyurl.com/floating-scale-surface-recon))
-> Simon Fuhrmann and Michael Goesele
+> Floating Scale Surface Reconstruction ([Website](http://tinyurl.com/floating-scale-surface-recon))<br/>
+> Simon Fuhrmann and Michael Goesele<br/>
 > In: ACM ToG (Proceedings of ACM SIGGRAPH 2014).
 
 ## FSSR Input Data ##
 
-FSSR requires as input a point set which contains several required and some optional attributes per sample. Currently, only PLY is supported as input and output format. The attributes are listed below:
+FSSR expects an input a point set which contains several required and some optional attributes per sample point. Currently, only PLY is supported as input and output format. The attributes are listed below:
 
     Name           PLY Attribute(s)   Type                 Required?
     ------------------------------------------------------------------
@@ -38,7 +38,7 @@ A typical PLY file header looks like this:
     property float value
     end_header
 
-If you are using MVE and want to create a surface from a set of depth maps, you can use the 'scene2pset' tool, which is included in the MVE distribution.
+If you are using MVE and want to create a surface from a set of depth maps, you can use the `scene2pset` tool, which is included in the MVE distribution.
 
     Usage: scene2pset [ OPTS ] SCENE_DIR MESH_OUT
 
@@ -46,7 +46,7 @@ Make sure to specify the parameter `--fssr=N` which selects the correct depth ma
 
 ## Running FSSR ##
 
-First, the implicit function defined by the input samples is evaluated and the isosurface is extracted. This is done with the `fssrecon` tool. Call the tool without arguments to see the help.
+First, the implicit function defined by the input samples is evaluated and the isosurface is extracted. This is done with the `fssrecon` tool. Call the tool without arguments to see the available options.
 
     Usage: fssrecon [ OPTS ] IN_PLY [ IN_PLY ... ] OUT_PLY
 

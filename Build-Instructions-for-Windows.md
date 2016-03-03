@@ -7,7 +7,7 @@ Building MVE on Windows is possible, but unsupported. There are a few issues whe
 - Export MainWindowTab symbol for UMVE plugins
 
 ## Requirements: ##
-- Visual Studio 2013 or newer
+- Visual Studio 2015 or newer
 - CMake 3.1 or newer
 
 ## Build instructions: ##

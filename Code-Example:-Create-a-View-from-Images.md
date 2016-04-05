@@ -15,8 +15,8 @@ main (void)
 
 	// Add images to view and save.
 	mve::View::Ptr view = mve::View::create();
-	view->set_image("original", img1);
-	view->set_image("undistorted", img2);
+	view->set_image(img1, "original");
+	view->set_image(img2, "undistorted");
 	view->save_view_as("/tmp/view.mve");
 
 	return 0;

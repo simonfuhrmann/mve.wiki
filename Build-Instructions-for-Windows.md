@@ -17,6 +17,7 @@ Building MVE on Windows is possible, but unsupported. There are a few issues whe
 First, we will build the required 3rd party libraries:
 
 1. Run cmake in the "3rdparty" folder
+  - Make sure that the build folder is the same as the source code folder
 2. Open "3rdparty.sln"
 3. Set the solution configuration to "Release"
 4. Build the solution

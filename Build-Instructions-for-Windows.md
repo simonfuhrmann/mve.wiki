@@ -7,7 +7,8 @@ Building MVE on Windows is possible, but unsupported. There are a few issues whe
 - Export MainWindowTab symbol for UMVE plugins
 
 ## Requirements: ##
-- Visual Studio 2015 or newer
+- 64-bit Windows
+- Visual Studio 2015 (64-bit) or newer
 - CMake 3.1 or newer
 
 ## Build instructions: ##
@@ -16,7 +17,7 @@ Building MVE on Windows is possible, but unsupported. There are a few issues whe
 
 First, we will build the required 3rd party libraries:
 
-1. Run cmake in the "3rdparty" folder
+1. Run cmake (configure + generate) in the "3rdparty" folder
   - Make sure that the build folder is the same as the source code folder
 2. Open "3rdparty.sln"
 3. Set the solution configuration to "Release"
@@ -24,7 +25,7 @@ First, we will build the required 3rd party libraries:
 
 Second, we will build MVE itself:
 
-1. Run cmake in "mve" folder
+1. Run cmake (configure + generate) in "mve" folder
 2. Open "MVE.sln"
 3. Set your desired solution configuration (you'll most likely want "Release")
 4. Build the solution

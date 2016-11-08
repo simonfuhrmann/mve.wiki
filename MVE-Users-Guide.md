@@ -76,3 +76,5 @@ The `dmrecon` application runs Multi-View Stereo (MVS) to reconstruct a depth ma
 ### Surface Reconstruction ###
 
 First, the `scene2pset` application is used to create an extremely dense point cloud as the union of all samples from all depth maps. Use the `-F` option to generate output that can be used by [Floating Scale Surface Reconstruction](http://www.gris.informatik.tu-darmstadt.de/projects/floating-scale-surface-recon/) and  [Poisson Surface Reconstruction](http://www.cs.jhu.edu/~misha/Code/PoissonRecon/). See the project websites for more information.
+
+scene2pset has the ability to mask out points from each image. Note that each image is stored in its own .mve directory within the views/ folder.  Make one mask for each image within its .mve/ directory, each with the same name e.g. "mask.png".  Then run scene2pset with the flag "-m mask.png" 

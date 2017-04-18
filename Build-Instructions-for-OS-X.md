@@ -4,7 +4,8 @@
 
 * Install MacOSX Command Line Tools for XCode (from https://developer.apple.com/downloads/)
 * Install homebrew (from http://mxcl.github.com/homebrew/)
- * `brew install git libpng jpeg libtiff qt5`
+ * `brew install git libpng jpeg libtiff qt`
+ * `brew link --force qt`
 * Clone MVE repository
  * `git clone git://github.com/simonfuhrmann/mve.git`
 * Build MVE and UMVE
@@ -17,6 +18,5 @@
  * Remove the `OPENMP=-fopenmp` line from `Makefile.inc`
  * Alternative: Temporary `export OPENMP=""` in your shell
 * Problems with `qmake`?
- * Use `brew link --force qt5` or try `brew linkapps qt5`
- * Add `/usr/local/bin` and/or `/usr/local/opt/qt5/bin` to `/etc/paths` 
- * Maybe add `/usr/local/opt/qt5/lib` to your `LIBRARY_PATH`
+ * Add `/usr/local/bin` and/or `/usr/local/opt/qt/bin` to `/etc/paths` 
+ * Maybe add `/usr/local/opt/qt/lib` to your `LIBRARY_PATH`

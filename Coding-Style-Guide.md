@@ -22,10 +22,10 @@ State C and C++ library includes first, then other libraries, then MVE libraries
 ## Formatting Conventions ##
 
 * **Types:** Use CamelCase for all types, classes, structs, enums, template parameters, typedefs.
-* **Variables:** Use lowercase and underscores `like_this` to separate words.
-* **Constants:** Use uppercase and underscores for compile time constants `LIKE_THIS`
-* **Functions declarations:** Use lowercase with underscores: `void my_member (int value) const;`
-* **Function calls:** Don't use spaces before the bracket: `int value = my_function();`
+* **Variables:** Use lowercase and underscores to separate words: `int my_variable = 10;`
+* **Constants:** Use uppercase and underscores for compile time constants `constexpr int MY_CONSTANT = 10;`
+* **Functions decl and defs:** Use lowercase with underscores: `void my_member_fn (int value) const;`
+* **Function calls:** Do not use spaces before the bracket when calling: `int value = my_function();`
 * **Scoping:** Curly brackets `{}` for scoping (function scopes, etc) go to their own line.
 
 ### Line Wrapping ###
@@ -34,7 +34,7 @@ Keep your lines in the 80 character limit. Longer lines have to be wrapped. Use 
 
 ````c++
 std::vector<std::string>
-this_is_a_long_function_definition(int some_argument,
+this_function_just_returns_an_empty_vector(int some_argument,
     int another_argument)
 {
     return std::vector();

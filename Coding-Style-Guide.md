@@ -27,11 +27,10 @@ State C and C++ library includes first, then other libraries, then MVE libraries
 * **Functions declarations:** Use lowercase with underscores: `void my_member (int value) const;`
 * **Function calls:** Don't use spaces before the bracket: `int value = my_function();`
 * **Scoping:** Curly brackets `{}` for scoping (function scopes, etc) go to their own line.
-* **Return values:** Return values go to their own line.
 
 ### Line Wrapping ###
 
-Keep your lines in the 80 character limit. Longer lines have to be wrapped. Use four spaces to indent wrapped lines. Do NOT align arguments.
+Keep your lines in the 80 character limit. Longer lines have to be wrapped. Use four spaces to indent wrapped lines. Do NOT align arguments. Put the return value on its own line.
 
 ````c++
 std::vector<std::string>

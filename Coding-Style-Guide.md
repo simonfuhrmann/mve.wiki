@@ -34,7 +34,7 @@ Keep your lines in the 80 character limit. Longer lines have to be wrapped. Use 
 
 ````c++
 std::vector<std::string>
-this_function_just_returns_an_empty_vector(int some_argument,
+this_function_just_returns_an_empty_vector (int some_argument,
     int another_argument)
 {
     return std::vector();

@@ -2,8 +2,9 @@
 
 ## General build instructions
 
-* Install MacOSX Command Line Tools for XCode (from https://developer.apple.com/downloads/)
+* Run `xcode-select --install` to install the macOS Command Line Tools
 * Install homebrew (from http://mxcl.github.com/homebrew/)
+ * Make sure `brew doctor` doesn't show any errors
  * `brew install git libpng jpeg libtiff qt`
  * `brew link --force qt`
 * Clone MVE repository

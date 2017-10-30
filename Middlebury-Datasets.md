@@ -59,3 +59,5 @@ done <$paramfile
 ### Feature Points ###
 
 The resulting scene does not contain feature points, since SfM was not run. If your algorithm requires SfM features, or you want to use `dmrecon` for reconstruction, features have to be computed for the scene using the existing camera parameters.
+
+Run the `featurerecon` application in `mve/apps/featurerecon` to generate features for a scene with existing camera parameters. Note that this is NOT a smart or efficient application. It will run feature detection, exhaustive matching, track generation and triangulation with simple outlier rejection and not a lot of option to customize the process.

@@ -18,6 +18,8 @@ For further documentation, refer to these Wiki pages.
 * The [[FSSR Users Guide]] (Floating Scale Surface Reconstruction)
 * The [[Math Cookbook]] (Camera conventions, etc.)
 
+If you want to use MVE with the Middlebury datasets, read our notes on the [[Middlebury Datasets]].
+
 ## Features ##
 
 MVE provides an API for management of scenes. A scene is composed of a set of views and each view describes an image viewport with associated camera parameters, images of various data type, and generic (binary) data. MVE also implements an incremental [[Structure from Motion]] system, a [[Multi-View Stereo]] algorithm based on [&#91;GSC+07&#93;](http://www.gris.informatik.tu-darmstadt.de/~mgoesele/projects.html#MVSCPC), and a user interface called [[UMVE]].

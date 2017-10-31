@@ -4,7 +4,7 @@
 
 ### Ground Truth Camera Parameters ###
 
-When working with the Middlebury datasets, it is important to note that they come with ground truth camera parameters. It is not advisable to run MVE's Structure-from-Motion (SfM) on the dataset if you want to use your results for evaluation on the Middlebury benchmark.
+When working with the [Middlebury Datasets](http://vision.middlebury.edu/mview/data/), it is important to note that they come with ground truth camera parameters. It is not advisable to run MVE's Structure-from-Motion (SfM) on the dataset if you want to use your results for evaluation on the Middlebury benchmark.
 
 Instead, you should create a scene with the provided ground truth camera parameters. The following script does that. It needs to be executed in the directory with the parameter file and the images.
 

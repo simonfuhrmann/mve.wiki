@@ -38,6 +38,7 @@ while read -a line; do
     ppyn=`echo $ppy / $height | bc -l`;
     pa=`echo $fleny / $flenx | bc -l`; # is this correct?
 
+    echo "Processing $image...";
     mkdir scene/views/$view;
     cp $image scene/views/$view/original.png;
 

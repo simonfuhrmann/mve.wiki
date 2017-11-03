@@ -50,8 +50,8 @@ while read -a line; do
     echo "focal_length = $flen" >> $metafile;
     echo "pixel_aspect = $pa" >> $metafile;
     echo "principal_point = $ppxn $ppyn" >> $metafile;
-    echo "rotation = ${line[10]} ${line[11]} ${line[12]} ${line[13]} ${line[14]} ${line[15]} ${line[16]} ${line[17]} ${line[18]}" >> $metafile;
-    echo "translation = ${line[19]} ${line[20]} ${line[21]}" >> $metafile;
+    echo "rotation = ${line[@]:10:9}" >> $metafile;
+    echo "translation = ${line[@]:19:3}" >> $metafile;
 
     viewid=$(($viewid+1));
 done <$paramfile

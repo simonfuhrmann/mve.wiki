@@ -2,10 +2,6 @@
 
 [![Build Status](https://travis-ci.org/simonfuhrmann/mve.svg?branch=master)](https://travis-ci.org/simonfuhrmann/mve)
 
-## ![Warning](http://kmgerich.com/archive/images/warning-small.png) View Format Changed! ![Warning](http://kmgerich.com/archive/images/warning-small.png) ##
-
-**With the release of MVE 2, the view file format has changed.** Previously, each view was stored in a single file. In the new format, every view is a directory containing one file for each embedding, and a meta data file with key/value pairs. The `viewupgrade` app can be used to upgrade your datasets to the new format. Be sure to make backups of important data! See [[MVE File Format]] for more details on the new format.
-
 ## Welcome to the MVE wiki! ##
 
 The Multi-View Environment is an effort to ease the work with multi-view datasets and to support the development of algorithms based on multiple views, such as Multi-View Stereo or Photometric Stereo. The project is initiated and maintained by [Michael Goesele's research group](http://www.gris.tu-darmstadt.de/research/captreal/index.en.htm) at the [TU Darmstadt](http://www.tu-darmstadt.de/index.en.jsp).

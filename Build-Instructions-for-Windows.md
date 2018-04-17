@@ -9,7 +9,7 @@ Building MVE on Windows is possible, but unsupported. There are a few issues whe
 ## Requirements: ##
 - 64-bit Windows
 - Visual Studio 2015 (64-bit) or newer
-- CMake 3.1 or newer
+- CMake 3.7 or newer
 
 ## Build instructions: ##
 1. Pull from https://github.com/andre-schulz/mve.git
@@ -18,7 +18,6 @@ Building MVE on Windows is possible, but unsupported. There are a few issues whe
 First, we will build the required 3rd party libraries:
 
 1. Run cmake (configure + generate) in the "3rdparty" folder
-  - Make sure that the build folder is the same as the source code folder
 2. Open "3rdparty.sln"
 3. Set the solution configuration to "Release"
 4. Build the solution

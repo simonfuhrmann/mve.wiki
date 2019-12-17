@@ -17,14 +17,6 @@ Here are a few examples how to use the libraries:
 * [[Code Example: Create a View from Images]]
 * [[Code Example: Iterate over Images in a Scene]]
 
-## Contributing to MVE ##
-
-MVE has a strict style policy, please look at [[How to Contribute]] for information. 
-
-## API Changes ##
-
-API changes affect code that depends on MVE. We try to keep these changes as easy as possible for users of the API, but sometimes it's better to abandon old code for the sake of a better design. The [[Support and Updates]] page lists those API changes and sometimes we provide tools for automated code updates.
-
 ## Testing with GoogleTest ##
 
 MVE uses [Google's testing framework](https://code.google.com/p/googletest/) for unit tests. The test cases  are located in the `mve/tests/` directory and can be built and executed with `make test`.

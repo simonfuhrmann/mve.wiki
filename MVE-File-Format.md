@@ -1,6 +1,6 @@
 > [Wiki Home](Home) ▸ **MVE File Format**
 
-This page describes the new MVE scene format which uses one directory for each view. The deprecated `.mve` file format is documented here: [[MVE File Format (deprecated)]].
+This page describes the MVE scene format; a set of directories and files that describe the cameras, per-camera data, as well as 3D features their relation to images.
 
 ## The Scene Format ##
 

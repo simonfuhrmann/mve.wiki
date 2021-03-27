@@ -6,7 +6,7 @@
 * Install homebrew (from http://mxcl.github.com/homebrew/)
  * Make sure `brew doctor` doesn't show any errors
  * `brew install git libpng jpeg libtiff qt@5`
- * `brew link --force qt`
+ * `brew link --force qt@5`
 * Clone MVE repository
  * `git clone git://github.com/simonfuhrmann/mve.git`
 * Build MVE and UMVE

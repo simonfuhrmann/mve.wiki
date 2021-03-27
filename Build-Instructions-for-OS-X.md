@@ -5,7 +5,7 @@
 * Run `xcode-select --install` to install the macOS Command Line Tools
 * Install homebrew (from http://mxcl.github.com/homebrew/)
  * Make sure `brew doctor` doesn't show any errors
- * `brew install git libpng jpeg libtiff qt`
+ * `brew install git libpng jpeg libtiff qt@5`
  * `brew link --force qt`
 * Clone MVE repository
  * `git clone git://github.com/simonfuhrmann/mve.git`

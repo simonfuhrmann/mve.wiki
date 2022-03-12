@@ -21,3 +21,11 @@
 * Problems with `qmake`?
  * Add `/usr/local/bin` and/or `/usr/local/opt/qt/bin` to `/etc/paths` 
  * Maybe add `/usr/local/opt/qt/lib` to your `LIBRARY_PATH`
+
+### For Apple m1 chip users
+* In homebrew of new version, packages are installed in `/opt/homebrew/...` instead of `/usr/local/...`, which is the default path.
+* Execute `export CPATH=/opt/homebrew/include` and `export LIBRARY_PATH=/opt/homebrew/lib` to set environmental variable.
+* `-march=native` not found? 
+* Use clang version not-less-than 13.0.0. Edit `Makefile.inc`, change `-march=native` to `-mcpu=apple-m1`.
+* `error: Couldn't determine host endianess` check [Issue 533](https://github.com/simonfuhrmann/mve/issues/533#issuecomment-767020541)
+* `undeclared identifier '__builtin_ia32_emms'...` for using `mmintrin.h`, a header for x86 intrinsics. Comment line 42, 43 in `libs/sfm/nearest_neighbor.cc`.

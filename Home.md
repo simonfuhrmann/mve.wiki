@@ -4,7 +4,7 @@
 
 ## Welcome to the MVE wiki! ##
 
-The Multi-View Environment is an effort to ease the work with multi-view datasets and to support the development of algorithms based on multiple views, such as Multi-View Stereo or Photometric Stereo. The project is initiated and maintained by [Michael Goesele's research group](http://www.gris.tu-darmstadt.de/research/captreal/index.en.htm) at the [TU Darmstadt](http://www.tu-darmstadt.de/index.en.jsp).
+The Multi-View Environment is an effort to ease the work with multi-view datasets and to support the development of algorithms based on multiple views, such as Multi-View Stereo or Photometric Stereo. The project was developed by Michael Goesele's research group at the [TU Darmstadt](https://www.tu-darmstadt.de/).
 
 For further documentation, refer to these Wiki pages.
 
@@ -18,16 +18,16 @@ If you want to use MVE with the Middlebury datasets, read our notes on the [[Mid
 
 ## Features ##
 
-MVE provides an API for management of scenes. A scene is composed of a set of views and each view describes an image viewport with associated camera parameters, images of various data type, and generic (binary) data. MVE also implements an incremental [[Structure from Motion]] system, a [[Multi-View Stereo]] algorithm based on [&#91;GSC+07&#93;](http://www.gris.informatik.tu-darmstadt.de/~mgoesele/projects.html#MVSCPC), and a user interface called [[UMVE]].
+MVE provides an API for management of scenes. A scene is composed of a set of views and each view describes an image viewport with associated camera parameters, images of various data type, and generic (binary) data. MVE also implements an incremental [[Structure from Motion]] system, a [[Multi-View Stereo]] algorithm based on [&#91;GSC+07&#93;](https://grail.cs.washington.edu/projects/mvscpc/download/Goesele-2007-MVS.pdf), and a user interface called [[UMVE]].
 
-MVE is written in C++ and consists of efficient, cross-platform and easy-to-use libraries. The code runs on Linux, MacOS X, Windows and others. MVE has minimal dependencies on external libraries: It depends on [libpng](http://www.libpng.org/pub/png/libpng.html), [libjpeg](http://www.ijg.org/) and [libtiff](http://www.libtiff.org/). A front-end [Qt](http://qt-project.org/)-based application called [[UMVE]] — the Ultimate MVE — is built on top of these libraries, for inspection of the datasets.
+MVE is written in C++ and consists of easy-to-use, cross-platform libraries. The code runs on Linux, MacOS X, and Windows. MVE has minimal dependencies on external libraries: It depends on [libpng](http://www.libpng.org/pub/png/libpng.html), [libjpeg](http://www.ijg.org/) and [libtiff](http://www.libtiff.org/). A front-end Qt-based application called [[UMVE]] — the Ultimate MVE — is built on top of these libraries, for inspection of the datasets.
 
 The MVE libraries support the following features:
 
 * A view container to aggregate per-view attributes (such as camera parameters), images of arbitrary size and type, and arbitrary data embeddings.
 * Scene management which aggregates multiple views.
 * An incremental Structure-from-Motion system, plus support to import from external applications such as [Noah Snavely's Bundler](http://phototour.cs.washington.edu/bundler/), [VisualSfM](http://ccwu.me/vsfm/) and [OpenMVG](http://imagine.enpc.fr/~moulonp/openMVG/), using the `makescene` application.
-* A Multi-View Stereo library implementing [&#91;GSC+07&#93;](http://www.gris.informatik.tu-darmstadt.de/~mgoesele/projects.html#MVSCPC).
+* A Multi-View Stereo library implementing [&#91;GSC+07&#93;](https://grail.cs.washington.edu/projects/mvscpc/download/Goesele-2007-MVS.pdf).
 * Image data type with loaders, writers and processing tools. Supported file types are PNG, JPG, TIFF, PFM and PPM.
 * Mesh data type with loaders, writers and processing tools. Supported file types are OFF, PLY and PBRT.
 * Various cross-platform routines, such as argument parser, timer, string processing, tokenizer, INI-file parser, endian conversion, threads and mutex, smart pointer, file system abstraction, atomic operations, sleep, ...
@@ -42,10 +42,6 @@ The UMVE application supports the following features:
 * Triangulation of depth maps.
 
 Rudimentary Python bindings are available [here](https://github.com/davll/py-mve).
-
-## Datasets ##
-
-A few example datasets can be found [here](https://www.gcc.tu-darmstadt.de/home/proj/mve/).
 
 ## License ##
 

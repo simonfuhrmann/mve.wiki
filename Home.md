@@ -18,7 +18,7 @@ If you want to use MVE with the Middlebury datasets, read our notes on the [[Mid
 
 ## Features ##
 
-MVE provides an API for management of scenes. A scene is composed of a set of views and each view describes an image viewport with associated camera parameters, images of various data type, and generic (binary) data. MVE also implements an incremental [[Structure from Motion]] system, a [[Multi-View Stereo]] algorithm based on [&#91;GSC+07&#93;](https://grail.cs.washington.edu/projects/mvscpc/download/Goesele-2007-MVS.pdf), and a user interface called [[UMVE]].
+MVE provides an API for management of scenes. A scene is composed of a set of views and each view describes an image viewport with associated camera parameters, images of various data type, and generic (binary) data. MVE also implements an incremental [[Structure from Motion]] system, a Multi-View Stereo algorithm based on [&#91;GSC+07&#93;](https://grail.cs.washington.edu/projects/mvscpc/download/Goesele-2007-MVS.pdf), and a user interface called [[UMVE]].
 
 MVE is written in C++ and consists of easy-to-use, cross-platform libraries. The code runs on Linux, MacOS X, and Windows. MVE has minimal dependencies on external libraries: It depends on [libpng](http://www.libpng.org/pub/png/libpng.html), [libjpeg](http://www.ijg.org/) and [libtiff](http://www.libtiff.org/). A front-end Qt-based application called [[UMVE]] — the Ultimate MVE — is built on top of these libraries, for inspection of the datasets.
 

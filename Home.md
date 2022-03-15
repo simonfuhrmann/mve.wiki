@@ -4,7 +4,7 @@
 
 ## Welcome to the MVE wiki! ##
 
-The Multi-View Environment is an effort to ease the work with multi-view datasets and to support the development of algorithms based on multiple views, such as Multi-View Stereo or Photometric Stereo. The project was developed by Michael Goesele's research group at the [TU Darmstadt](https://www.tu-darmstadt.de/).
+The Multi-View Environment is an effort to ease the work with multi-view datasets and to support the development of algorithms based on multiple views, such as Multi-View Stereo or Photometric Stereo. The project was developed by Michael Goesele's research group at the [TU Darmstadt](https://www.tu-darmstadt.de/). See the [[Research Papers]] page for a list of papers related to MVE.
 
 For further documentation, refer to these Wiki pages.
 

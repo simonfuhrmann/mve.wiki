@@ -4,7 +4,7 @@
 
 This is a guideline how to use FSSR, the _Floating Scale Surface Reconstruction_ software accompanying the following paper:
 
-> Floating Scale Surface Reconstruction ([Website](http://tinyurl.com/floating-scale-surface-recon))<br/>
+> Floating Scale Surface Reconstruction — [Paper, 11MB](http://www.simonfuhrmann.de/papers/sg2014-fssr.pdf)<br/>
 > Simon Fuhrmann and Michael Goesele<br/>
 > In: ACM ToG (Proceedings of ACM SIGGRAPH 2014).
 

@@ -13,7 +13,7 @@
  * `cd mve; make`
  * `cd apps/umve; qmake; make; ./umve`
 
-## Toubleshooting
+## Troubleshooting
 
 * `libgomp` not found?
  * Remove the `OPENMP=-fopenmp` line from `Makefile.inc`
@@ -22,7 +22,7 @@
  * Add `/usr/local/bin` and/or `/usr/local/opt/qt/bin` to `/etc/paths` 
  * Maybe add `/usr/local/opt/qt/lib` to your `LIBRARY_PATH`
 
-### For Apple m1 chip users
+### For Apple M1 chip users
 
 * In homebrew of new version, packages are installed in `/opt/homebrew/...` instead of `/usr/local/...`, which is the default path.
 * Execute `export CPATH=/opt/homebrew/include` and `export LIBRARY_PATH=/opt/homebrew/lib` to set environmental variable.

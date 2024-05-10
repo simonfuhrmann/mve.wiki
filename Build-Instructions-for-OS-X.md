@@ -27,4 +27,3 @@
 * In homebrew of new version, packages are installed in `/opt/homebrew/...` instead of `/usr/local/...`, which is the default path.
 * Execute `export CPATH=/opt/homebrew/include` and `export LIBRARY_PATH=/opt/homebrew/lib` to set environmental variable.
 * `-march=native` not found? Edit `Makefile.inc` and change it. Starting with clang 13, `-mcpu=apple-m1` is available. Starting with clang 15, `-march=native` is available for M1.
-* `undeclared identifier '__builtin_ia32_emms'...` for using `mmintrin.h`, a header for x86 intrinsics. Comment line 42, 43 in `libs/sfm/nearest_neighbor.cc`.
